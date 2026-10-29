@@ -1,0 +1,39 @@
+<?xml version="1.0"?>
+<!--
+/**
+ * SMCstylus_NewsletterCoupon – Default Configuration.
+ *
+ * @author    Mihai Calin Simion <simion.mihai.calin@gmail.com> | https://smcstylus.com
+ * @copyright Copyright (c) 2026 Mihai Calin Simion
+ * @license   MIT, see the LICENSE file
+ * @link      https://github.com/smcstylus/magento2-newsletter-coupon
+ */
+-->
+<config xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+        xsi:noNamespaceSchemaLocation="urn:magento:module:Magento_Store:etc/config.xsd">
+    <default>
+        <smc_newsletter_coupon>
+            <general>
+                <enabled>0</enabled>
+                <validity_days>30</validity_days>
+                <validity_hours>0</validity_hours>
+                <restore_on_cancel>0</restore_on_cancel>
+            </general>
+            <email>
+                <template>smc_newsletter_coupon_email_template</template>
+                <confirm_template>smc_newsletter_coupon_email_confirm_template</confirm_template>
+                <identity>general</identity>
+            </email>
+            <popup>
+                <enabled>1</enabled>
+                <delay>5</delay>
+                <repeat_days>7</repeat_days>
+                <ask_name>1</ask_name>
+                <title>{{discount}} off your first order</title>
+                <text>Subscribe to our newsletter and we will email you a code for {{discount}} off your first order, on every product that is not already discounted.</text>
+                <button>Send me the code</button>
+                <success>Thank you! If this address is not subscribed yet, we have sent it an email to confirm the subscription; please also check your spam folder. Your code follows the confirmation.</success>
+            </popup>
+        </smc_newsletter_coupon>
+    </default>
+</config>

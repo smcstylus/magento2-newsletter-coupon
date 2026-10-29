@@ -1,0 +1,105 @@
+<?xml version="1.0"?>
+<!--
+/**
+ * SMCstylus_NewsletterCoupon – System Configuration.
+ *
+ * @author    Mihai Calin Simion <simion.mihai.calin@gmail.com> | https://smcstylus.com
+ * @copyright Copyright (c) 2026 Mihai Calin Simion
+ * @license   MIT, see the LICENSE file
+ * @link      https://github.com/smcstylus/magento2-newsletter-coupon
+ */
+-->
+<config xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+        xsi:noNamespaceSchemaLocation="urn:magento:module:Magento_Config:etc/system_file.xsd">
+    <system>
+        <section id="smc_newsletter_coupon" translate="label" sortOrder="250" showInDefault="1" showInWebsite="1" showInStore="1">
+            <label>Newsletter Coupon</label>
+            <tab>smcstylus</tab>
+            <resource>SMCstylus_NewsletterCoupon::config</resource>
+            <group id="general" translate="label comment" sortOrder="10" showInDefault="1" showInWebsite="1" showInStore="1">
+                <label>Codes</label>
+                <comment><![CDATA[The popup and the store's newsletter forms only send a confirmation link; the address is subscribed when its owner confirms, and a new subscriber with no orders then gets one code, once per address. Already subscribed: no email at all. Existing subscribers, and anyone who unsubscribes and subscribes again, get no code.]]></comment>
+                <field id="enabled" translate="label" type="select" sortOrder="10" showInDefault="1" showInWebsite="1" showInStore="1" canRestore="1">
+                    <label>Enabled</label>
+                    <source_model>Magento\Config\Model\Config\Source\Yesno</source_model>
+                </field>
+                <field id="rule_id" translate="label comment" type="select" sortOrder="20" showInDefault="1" showInWebsite="1" showInStore="1">
+                    <label>Discount (Cart Price Rule)</label>
+                    <source_model>SMCstylus\NewsletterCoupon\Model\Config\Source\Rules</source_model>
+                    <comment><![CDATA[The rule gives the discount and chooses the products it applies to. It needs Coupon "Specific Coupon" with "Use Auto Generation" ticked, Uses per Coupon 1, and, in Actions, the condition "Product Has a Catalog Discount is No". See Help.]]></comment>
+                </field>
+                <field id="validity_days" translate="label comment" type="text" sortOrder="30" showInDefault="1" showInWebsite="1" showInStore="1" canRestore="1">
+                    <label>Valid for (days)</label>
+                    <validate>required-entry validate-digits validate-digits-range digits-range-0-90</validate>
+                    <comment>0 to 90. Days and hours both 0: the code does not expire.</comment>
+                </field>
+                <field id="validity_hours" translate="label comment" type="text" sortOrder="40" showInDefault="1" showInWebsite="1" showInStore="1" canRestore="1">
+                    <label>and (hours)</label>
+                    <validate>required-entry validate-digits validate-digits-range digits-range-0-23</validate>
+                    <comment>Added to the days; 90 days is the most in all.</comment>
+                </field>
+                <field id="restore_on_cancel" translate="label comment" type="select" sortOrder="50" showInDefault="1" showInWebsite="1" showInStore="1" canRestore="1">
+                    <label>Code Valid Again when the Order Is Cancelled</label>
+                    <source_model>Magento\Config\Model\Config\Source\Yesno</source_model>
+                    <comment>No: a code used on an order stays used, even if the order is cancelled. Yes: cancelling the order frees the code, until it expires. The setting of the order's store view applies.</comment>
+                </field>
+            </group>
+            <group id="email" translate="label" sortOrder="20" showInDefault="1" showInWebsite="1" showInStore="1">
+                <label>Email</label>
+                <field id="template" translate="label comment" type="select" sortOrder="10" showInDefault="1" showInWebsite="1" showInStore="1" canRestore="1">
+                    <label>Email Template</label>
+                    <source_model>Magento\Config\Model\Config\Source\Email\Template</source_model>
+                    <comment>Variables: name, code, discount, expires (empty when the code does not expire).</comment>
+                </field>
+                <field id="confirm_template" translate="label comment" type="select" sortOrder="15" showInDefault="1" showInWebsite="1" showInStore="1" canRestore="1">
+                    <label>Confirmation Email Template</label>
+                    <source_model>Magento\Config\Model\Config\Source\Email\Template</source_model>
+                    <comment>Sent when someone enters an address in the popup or any newsletter form. Variables: name, confirm_url, days. Keep it free of offers: in some countries an offer in a confirmation email counts as advertising sent without consent.</comment>
+                </field>
+                <field id="identity" translate="label" type="select" sortOrder="20" showInDefault="1" showInWebsite="1" showInStore="1" canRestore="1">
+                    <label>Email Sender</label>
+                    <source_model>Magento\Config\Model\Config\Source\Email\Identity</source_model>
+                </field>
+            </group>
+            <group id="popup" translate="label comment" sortOrder="30" showInDefault="1" showInWebsite="1" showInStore="1">
+                <label>Popup</label>
+                <comment><![CDATA[{{discount}} in the texts becomes the rule's discount, e.g. 10% or 20,00 €. The popup is not shown in the cart and the checkout.]]></comment>
+                <field id="enabled" translate="label comment" type="select" sortOrder="10" showInDefault="1" showInWebsite="1" showInStore="1" canRestore="1">
+                    <label>Show the Popup</label>
+                    <source_model>Magento\Config\Model\Config\Source\Yesno</source_model>
+                    <comment>No still sends codes to new subscribers from the store's other newsletter forms.</comment>
+                </field>
+                <field id="delay" translate="label" type="text" sortOrder="20" showInDefault="1" showInWebsite="1" showInStore="1" canRestore="1">
+                    <label>Show after (seconds)</label>
+                    <validate>required-entry validate-digits</validate>
+                </field>
+                <field id="repeat_days" translate="label comment" type="text" sortOrder="30" showInDefault="1" showInWebsite="1" showInStore="1" canRestore="1">
+                    <label>Show Again after Closing (days)</label>
+                    <validate>required-entry validate-digits</validate>
+                    <comment>After a subscription from the popup it is not shown again in that browser.</comment>
+                </field>
+                <field id="ask_name" translate="label" type="select" sortOrder="40" showInDefault="1" showInWebsite="1" showInStore="1" canRestore="1">
+                    <label>Ask for the First Name (optional field)</label>
+                    <source_model>Magento\Config\Model\Config\Source\Yesno</source_model>
+                </field>
+                <field id="title" translate="label" type="text" sortOrder="50" showInDefault="1" showInWebsite="1" showInStore="1" canRestore="1">
+                    <label>Title</label>
+                </field>
+                <field id="text" translate="label" type="textarea" sortOrder="60" showInDefault="1" showInWebsite="1" showInStore="1" canRestore="1">
+                    <label>Text</label>
+                </field>
+                <field id="button" translate="label" type="text" sortOrder="70" showInDefault="1" showInWebsite="1" showInStore="1" canRestore="1">
+                    <label>Button</label>
+                </field>
+                <field id="success" translate="label comment" type="textarea" sortOrder="80" showInDefault="1" showInWebsite="1" showInStore="1" canRestore="1">
+                    <label>Text after Subscribing</label>
+                    <comment>The one reply to every valid address, in the popup and the newsletter forms, so it never tells whether an address was subscribed or had orders.</comment>
+                </field>
+                <field id="note" translate="label comment" type="textarea" sortOrder="90" showInDefault="1" showInWebsite="1" showInStore="1">
+                    <label>Small Print</label>
+                    <comment><![CDATA[Under the form, e.g. the privacy policy. Links (&lt;a href&gt;), &lt;strong&gt; and &lt;em&gt; are kept.]]></comment>
+                </field>
+            </group>
+        </section>
+    </system>
+</config>

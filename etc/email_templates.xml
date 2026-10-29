@@ -1,0 +1,18 @@
+<?xml version="1.0"?>
+<!--
+/**
+ * SMCstylus_NewsletterCoupon – Email Templates.
+ *
+ * @author    Mihai Calin Simion <simion.mihai.calin@gmail.com> | https://smcstylus.com
+ * @copyright Copyright (c) 2026 Mihai Calin Simion
+ * @license   MIT, see the LICENSE file
+ * @link      https://github.com/smcstylus/magento2-newsletter-coupon
+ */
+-->
+<config xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+        xsi:noNamespaceSchemaLocation="urn:magento:module:Magento_Email:etc/email_templates.xsd">
+    <template id="smc_newsletter_coupon_email_template" label="Newsletter Coupon: Your Code" file="coupon.html"
+              type="html" module="SMCstylus_NewsletterCoupon" area="frontend"/>
+    <template id="smc_newsletter_coupon_email_confirm_template" label="Newsletter Coupon: Confirm Your Subscription"
+              file="confirm.html" type="html" module="SMCstylus_NewsletterCoupon" area="frontend"/>
+</config>

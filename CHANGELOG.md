@@ -1,0 +1,24 @@
+# Changelog
+
+All notable changes to this module are documented in this file.
+
+The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
+
+## [1.2.1] - 2026-10-29
+
+First public release, under the MIT licence. Needs SMCstylus Main Core 1.13.0 or later.
+
+- Subscription popup with texts per store view; the popup and every newsletter form of the store
+  subscribe an address only after its owner confirms by email, from a page with a button.
+- One confirmation email per address and the same reply for every address; the confirmation email
+  carries no offer.
+- One unique, single-use discount code per new subscriber without orders, tied to the address,
+  valid for a set time (up to 90 days, or never), first order only. Re-subscribing after an
+  unsubscribe works, with no new code.
+- Proof of consent with each request: source, time and visitor address of the request and of the
+  confirmation, and the popup texts shown. Behind Cloudflare the visitor's own address is recorded.
+- Cart price rule condition "Product Has a Catalog Discount" to keep the code off products with a
+  special price, a catalog price rule or a tier price.
+- Codes sent by hand from the admin, a grid of every code with CSV export, an option to free the
+  code of a cancelled order.
+- Translations: English, Romanian, French, German, Italian.

@@ -1,0 +1,37 @@
+{
+    "smcstylus_newsletter_coupon": {
+        "column": {
+            "code_id": true,
+            "coupon_code": true,
+            "email": true,
+            "email_key": true,
+            "name": true,
+            "store_id": true,
+            "source": true,
+            "rule_id": true,
+            "first_order_only": true,
+            "note": true,
+            "mail_sent": true,
+            "created_at": true,
+            "issued_at": true,
+            "expires_at": true,
+            "used_at": true,
+            "order_id": true,
+            "order_increment_id": true,
+            "confirm_token": true,
+            "confirm_sent_at": true,
+            "confirmed_at": true,
+            "request_source": true,
+            "request_ip": true,
+            "confirm_ip": true,
+            "consent_text": true
+        },
+        "index": {
+            "SMCSTYLUS_NEWSLETTER_COUPON_EMAIL_KEY": true
+        },
+        "constraint": {
+            "PRIMARY": true,
+            "SMCSTYLUS_NEWSLETTER_COUPON_COUPON_CODE": true
+        }
+    }
+}

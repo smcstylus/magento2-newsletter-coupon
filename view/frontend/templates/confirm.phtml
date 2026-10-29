@@ -1,0 +1,27 @@
+<?php
+/**
+ * SMCstylus_NewsletterCoupon – Confirmation page.
+ *
+ * @author    Mihai Calin Simion <simion.mihai.calin@gmail.com> | https://smcstylus.com
+ * @copyright Copyright (c) 2026 Mihai Calin Simion
+ * @license   MIT, see the LICENSE file
+ * @link      https://github.com/smcstylus/magento2-newsletter-coupon
+ */
+
+/** @var \SMCstylus\NewsletterCoupon\Block\Confirm $block */
+/** @var \Magento\Framework\Escaper $escaper */
+?>
+<div class="smc-nlc-confirm">
+    <?php if ($block->isValid()): ?>
+        <p><?= $escaper->escapeHtml(__('Confirm the newsletter subscription of %1.', $block->getEmail())) ?></p>
+        <form action="<?= $escaper->escapeUrl($block->getPostUrl()) ?>" method="post">
+            <?= $block->getBlockHtml('formkey') ?>
+            <input type="hidden" name="id" value="<?= (int)$block->getRequestId() ?>">
+            <input type="hidden" name="token" value="<?= $escaper->escapeHtmlAttr($block->getToken()) ?>">
+            <button type="submit" class="action primary"><?= $escaper->escapeHtml(__('Confirm My Subscription')) ?></button>
+        </form>
+        <p class="smc-nlc-confirm__note"><?= $escaper->escapeHtml(__('Did not ask for it? Leave this page: nothing happens without the button.')) ?></p>
+    <?php else: ?>
+        <p><?= $escaper->escapeHtml(__('This confirmation link is not valid any more. Subscribe again to get a new one.')) ?></p>
+    <?php endif; ?>
+</div>

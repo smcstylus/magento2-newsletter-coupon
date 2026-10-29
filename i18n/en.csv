@@ -1,0 +1,174 @@
+On this store,On this store
+What it does,What it does
+A popup,A popup
+"Offers the discount for subscribing, after a few seconds, with texts per store view. Not shown in the cart and the checkout.","Offers the discount for subscribing, after a few seconds, with texts per store view. Not shown in the cart and the checkout."
+One code per address,One code per address
+"The popup and the newsletter forms send a confirmation link; once the owner confirms, a new subscriber with no orders gets a unique code. Already subscribed: no email. +tags and Gmail dots do not make a new address.","The popup and the newsletter forms send a confirmation link; once the owner confirms, a new subscriber with no orders gets a unique code. Already subscribed: no email. +tags and Gmail dots do not make a new address."
+Tied to the address,Tied to the address
+"The code works once, with the address it was sent to, on a first order, before it expires.","The code works once, with the address it was sent to, on a first order, before it expires."
+No double discounts,No double discounts
+"The rule condition ""Product Has a Catalog Discount is No"" leaves out products with a special price, a catalog rule or a tier price.","The rule condition ""Product Has a Catalog Discount is No"" leaves out products with a special price, a catalog rule or a tier price."
+Codes by hand,Codes by hand
+"Send a Code generates a code for any address, with its own discount and validity.","Send a Code generates a code for any address, with its own discount and validity."
+Every code listed,Every code listed
+"Name, email, code, expiry and the order it was used on, with CSV export.","Name, email, code, expiry and the order it was used on, with CSV export."
+Create the cart price rule,Create the cart price rule
+"Marketing > Cart Price Rules: Specific Coupon with Use Auto Generation, Uses per Coupon 1, the discount, and in Actions ""Product Has a Catalog Discount is No"" plus the categories it is for.","Marketing > Cart Price Rules: Specific Coupon with Use Auto Generation, Uses per Coupon 1, the discount, and in Actions ""Product Has a Catalog Discount is No"" plus the categories it is for."
+Choose it per store view,Choose it per store view
+"Stores > Configuration > SMCstylus > Newsletter Coupon: enable, choose the rule, the validity and the popup texts.","Stores > Configuration > SMCstylus > Newsletter Coupon: enable, choose the rule, the validity and the popup texts."
+Check the email,Check the email
+"Subscribe with an address of yours, then find the code under SMCstylus Tools > Newsletter Coupon > Codes.","Subscribe with an address of yours, then find the code under SMCstylus Tools > Newsletter Coupon > Codes."
+%1 codes issued,%1 codes issued
+"By subscription and by hand, on every store view.","By subscription and by hand, on every store view."
+%1 codes used,%1 codes used
+See SMCstylus Tools > Newsletter Coupon > Codes.,See SMCstylus Tools > Newsletter Coupon > Codes.
+Newsletter Coupon Codes,Newsletter Coupon Codes
+Send a Code,Send a Code
+Yes,Yes
+No,No
+ID,ID
+Created,Created
+Name,Name
+Email,Email
+Code,Code
+Store View,Store View
+Source,Source
+Subscription,Subscription
+Sent by hand,Sent by hand
+First Order Only,First Order Only
+Email Sent,Email Sent
+Confirmed,Confirmed
+Expires,Expires
+Used,Used
+Order,Order
+Note,Note
+CSV,CSV
+Generate and Send,Generate and Send
+Send a Discount Code,Send a Discount Code
+The code is generated from the rule and emailed at once. It works only with this email address and only once. The person is not subscribed to the newsletter.,The code is generated from the rule and emailed at once. It works only with this email address and only once. The person is not subscribed to the newsletter.
+"The language of the email, and the store the code is for.","The language of the email, and the store the code is for."
+Discount (Cart Price Rule),Discount (Cart Price Rule)
+Valid for (days),Valid for (days)
+and (hours),and (hours)
+Days and hours both 0: the code does not expire. 90 days is the most.,Days and hours both 0: the code does not expire. 90 days is the most.
+Yes: refused if the address already has an order.,Yes: refused if the address already has an order.
+"For the admin only, e.g. who the code is for.","For the admin only, e.g. who the code is for."
+1. The cart price rule,1. The cart price rule
+"The discount itself is a Magento cart price rule, so everything Magento offers there applies: percentage or fixed amount, websites, customer groups, the products it is for. Create it under Marketing > Cart Price Rules:","The discount itself is a Magento cart price rule, so everything Magento offers there applies: percentage or fixed amount, websites, customer groups, the products it is for. Create it under Marketing > Cart Price Rules:"
+"Coupon: Specific Coupon, with ""Use Auto Generation"" ticked. Each code is generated from the rule when it is sent.","Coupon: Specific Coupon, with ""Use Auto Generation"" ticked. Each code is generated from the rule when it is sent."
+Uses per Coupon: 1. Uses per Customer: 1.,Uses per Coupon: 1. Uses per Customer: 1.
+"Customer Groups: all those who can buy, NOT LOGGED IN included (guests).","Customer Groups: all those who can buy, NOT LOGGED IN included (guests)."
+"Actions > Apply: Percent of product price discount, with the percentage.","Actions > Apply: Percent of product price discount, with the percentage."
+"Actions > ""Apply the rule only to cart items matching the following conditions"": ""Product Has a Catalog Discount is No"" (under Price), plus any category conditions, e.g. ""Category is not Samples, Accessories"".","Actions > ""Apply the rule only to cart items matching the following conditions"": ""Product Has a Catalog Discount is No"" (under Price), plus any category conditions, e.g. ""Category is not Samples, Accessories""."
+"Discard subsequent rules: Yes, so no other rule adds to the discount.","Discard subsequent rules: Yes, so no other rule adds to the discount."
+"""Product Has a Catalog Discount"" is Yes when the product sells below its regular price: a special price within its dates, a catalog price rule, or a tier price for the quantity in the cart. For configurable and bundle products the products actually bought are checked. Magento accepts one coupon code per cart, so the code never adds to another code.","""Product Has a Catalog Discount"" is Yes when the product sells below its regular price: a special price within its dates, a catalog price rule, or a tier price for the quantity in the cart. For configurable and bundle products the products actually bought are checked. Magento accepts one coupon code per cart, so the code never adds to another code."
+"2. Settings, per store view","2. Settings, per store view"
+"Stores > Configuration > SMCstylus > Newsletter Coupon. Every setting can differ per website and store view: one store can give 10% and another 15%, with its own rule.","Stores > Configuration > SMCstylus > Newsletter Coupon. Every setting can differ per website and store view: one store can give 10% and another 15%, with its own rule."
+"Codes: enable, the rule, and how long a code is valid: days (0 to 90) and hours; both 0 for a code that does not expire.","Codes: enable, the rule, and how long a code is valid: days (0 to 90) and hours; both 0 for a code that does not expire."
+Code Valid Again when the Order Is Cancelled: No (default) keeps the code used; Yes frees it until it expires.,Code Valid Again when the Order Is Cancelled: No (default) keeps the code used; Yes frees it until it expires.
+"Email: the template (Marketing > Email Templates, based on ""Newsletter Coupon: Your Code"") and the sender.","Email: the template (Marketing > Email Templates, based on ""Newsletter Coupon: Your Code"") and the sender."
+"Popup: whether it is shown, after how many seconds, how many days it stays away once closed, the optional first-name field, and the texts. {{discount}} becomes the rule's discount.","Popup: whether it is shown, after how many seconds, how many days it stays away once closed, the optional first-name field, and the texts. {{discount}} becomes the rule's discount."
+3. Who gets a code,3. Who gets a code
+"The popup and every newsletter form of the store (the footer, CMS blocks: anything posting to newsletter/subscriber/new) do not subscribe anyone. They email the address a confirmation link; the address is subscribed when its owner opens the link and presses the button on the page, and a new subscriber then gets the code. The visitor always reads the same reply, so it never tells whether an address was subscribed or had orders.","The popup and every newsletter form of the store (the footer, CMS blocks: anything posting to newsletter/subscriber/new) do not subscribe anyone. They email the address a confirmation link; the address is subscribed when its owner opens the link and presses the button on the page, and a new subscriber then gets the code. The visitor always reads the same reply, so it never tells whether an address was subscribed or had orders."
+An address already subscribed gets no email at all.,An address already subscribed gets no email at all.
+"One confirmation email per address: an address that already asked, confirmed or got a code gets no other, and a new request changes nothing. The link works once and for 7 days; requests nobody confirmed are deleted after 7 days, and only then can the address ask again.","One confirmation email per address: an address that already asked, confirmed or got a code gets no other, and a new request changes nothing. The link works once and for 7 days; requests nobody confirmed are deleted after 7 days, and only then can the address ask again."
+The link opens a page with a button: mail scanners that open links do not subscribe anyone.,The link opens a page with a button: mail scanners that open links do not subscribe anyone.
+"A new account with the newsletter box ticked is subscribed as Magento does it, and gets the code at once.","A new account with the newsletter box ticked is subscribed as Magento does it, and gets the code at once."
+"Nothing for existing subscribers, nor for anyone who unsubscribes and subscribes again.","Nothing for existing subscribers, nor for anyone who unsubscribes and subscribes again."
+"Nothing for an address, or a customer account, that already has an order (cancelled orders do not count).","Nothing for an address, or a customer account, that already has an order (cancelled orders do not count)."
+"One code per address in its life. Addresses are compared without case, +tags and, for Gmail, dots: jane.doe+shop@gmail.com is janedoe@gmail.com.","One code per address in its life. Addresses are compared without case, +tags and, for Gmail, dots: jane.doe+shop@gmail.com is janedoe@gmail.com."
+4. Using the code,4. Using the code
+"The customer enters the code in the cart or at checkout. It is refused, with the reason, when it was used already, when it has expired, when the order's email is not the one the code was sent to, or, for a first-order code, when the address already has an order. A guest's cart has no email yet: those two checks run again when the order is placed, and the order is stopped with the reason until the code is removed.","The customer enters the code in the cart or at checkout. It is refused, with the reason, when it was used already, when it has expired, when the order's email is not the one the code was sent to, or, for a first-order code, when the address already has an order. A guest's cart has no email yet: those two checks run again when the order is placed, and the order is stopped with the reason until the code is removed."
+"When no product in the cart qualifies (all discounted, or outside the rule's categories) the customer reads that the code applies only to eligible products that are not already discounted.","When no product in the cart qualifies (all discounted, or outside the rule's categories) the customer reads that the code applies only to eligible products that are not already discounted."
+"Magento itself frees a coupon when its order is cancelled. The module keeps its own record, so a used code stays used unless ""Code Valid Again when the Order Is Cancelled"" is Yes.","Magento itself frees a coupon when its order is cancelled. The module keeps its own record, so a used code stays used unless ""Code Valid Again when the Order Is Cancelled"" is Yes."
+5. Sending a code by hand,5. Sending a code by hand
+"SMCstylus Tools > Newsletter Coupon > Send a Code: an address, an optional name, the store view (the email's language), the rule, the validity, whether it is for a first order only, and a note for yourself. The code is generated and emailed at once, and works only with that address. The person is not subscribed to the newsletter.","SMCstylus Tools > Newsletter Coupon > Send a Code: an address, an optional name, the store view (the email's language), the rule, the validity, whether it is for a first order only, and a note for yourself. The code is generated and emailed at once, and works only with that address. The person is not subscribed to the newsletter."
+6. The list of codes,6. The list of codes
+"SMCstylus Tools > Newsletter Coupon > Codes lists every code: name, email, code, store view, source, whether the email left, expiry, when it was used and on which order. Filter and export to CSV. A subscription waiting for confirmation shows without a code.","SMCstylus Tools > Newsletter Coupon > Codes lists every code: name, email, code, store view, source, whether the email left, expiry, when it was used and on which order. Filter and export to CSV. A subscription waiting for confirmation shows without a code."
+The list holds names and email addresses: give the role only to people who may see customer data.,The list holds names and email addresses: give the role only to people who may see customer data.
+7. Protection,7. Protection
+"Nobody is subscribed without confirming from their own mailbox, and an address already subscribed gets no email.","Nobody is subscribed without confirming from their own mailbox, and an address already subscribed gets no email."
+"A hidden field catches robots, and one visitor address can try 20 times an hour. Behind Cloudflare the visitor's own address counts: Cloudflare's CF-Connecting-IP header, believed only when the request really comes from Cloudflare's networks.","A hidden field catches robots, and one visitor address can try 20 times an hour. Behind Cloudflare the visitor's own address counts: Cloudflare's CF-Connecting-IP header, believed only when the request really comes from Cloudflare's networks."
+"One confirmation email per address (again only after an unconfirmed link expired) and one code email in its life, so the forms cannot be used to send mail repeatedly.","One confirmation email per address (again only after an unconfirmed link expired) and one code email in its life, so the forms cannot be used to send mail repeatedly."
+"With SMCstylus Google Captcha the popup can be protected too, without changing either module: in its custom forms add the selector .smc-nlc__form and the path /smcnewslettercoupon/subscribe/index (per store view if needed). Remove the two lines to turn it off. The popup sends the captcha's token with the form and asks for a new one on every try.","With SMCstylus Google Captcha the popup can be protected too, without changing either module: in its custom forms add the selector .smc-nlc__form and the path /smcnewslettercoupon/subscribe/index (per store view if needed). Remove the two lines to turn it off. The popup sends the captcha's token with the form and asks for a new one on every try."
+Something went wrong with the subscription.,Something went wrong with the subscription.
+SMCstylus Newsletter Coupon - About,SMCstylus Newsletter Coupon - About
+Please enter a valid email address.,Please enter a valid email address.
+Code %1 was sent to %2.,Code %1 was sent to %2.
+"Code %1 was created, but the email could not be sent; see var/log/smcstylus_newslettercoupon.log. Give the code to %2 yourself.","Code %1 was created, but the email could not be sent; see var/log/smcstylus_newslettercoupon.log. Give the code to %2 yourself."
+SMCstylus Newsletter Coupon - Help,SMCstylus Newsletter Coupon - Help
+Confirm Your Subscription,Confirm Your Subscription
+This confirmation link is not valid any more. Subscribe again to get a new one.,This confirmation link is not valid any more. Subscribe again to get a new one.
+Your subscription is confirmed. Thank you!,Your subscription is confirmed. Thank you!
+Your discount code is on its way to your inbox.,Your discount code is on its way to your inbox.
+-- Choose a rule --,-- Choose a rule --
+%1 - inactive,%1 - inactive
+"Sorry, but the administrator denied subscription for guests. Please <a href=""%1"">register</a>.","Sorry, but the administrator denied subscription for guests. Please <a href=""%1"">register</a>."
+Too many attempts. Please try again later.,Too many attempts. Please try again later.
+This code has already been used.,This code has already been used.
+This code has expired.,This code has expired.
+This code was sent to another email address. Use it with the address it was sent to.,This code was sent to another email address. Use it with the address it was sent to.
+This code is for a first order only.,This code is for a first order only.
+"Cart price rule %1 cannot give codes on this store view: it must be active, on the store's website, with Use Auto Generation.","Cart price rule %1 cannot give codes on this store view: it must be active, on the store's website, with Use Auto Generation."
+No code was generated.,No code was generated.
+Product Has a Catalog Discount,Product Has a Catalog Discount
+%1 Remove the discount code to place the order.,%1 Remove the discount code to place the order.
+This code applies only to eligible products that are not already discounted.,This code applies only to eligible products that are not already discounted.
+Price,Price
+Confirm the newsletter subscription of %1.,Confirm the newsletter subscription of %1.
+Confirm My Subscription,Confirm My Subscription
+Did not ask for it? Leave this page: nothing happens without the button.,Did not ask for it? Leave this page: nothing happens without the button.
+Close,Close
+First name (optional),First name (optional)
+Confirm your subscription to the %store_name newsletter,Confirm your subscription to the %store_name newsletter
+"Hello %name,","Hello %name,"
+"Hello,","Hello,"
+Someone entered this email address on %store_name to subscribe to the newsletter.,Someone entered this email address on %store_name to subscribe to the newsletter.
+"If it was not you, ignore this email: you will not be subscribed and will not hear from us again.","If it was not you, ignore this email: you will not be subscribed and will not hear from us again."
+"To confirm the subscription, open the link below and press the button on the page:","To confirm the subscription, open the link below and press the button on the page:"
+The link is valid for %days days.,The link is valid for %days days.
+Your %discount discount code,Your %discount discount code
+Thank you for subscribing to the %store_name newsletter.,Thank you for subscribing to the %store_name newsletter.
+Here is your code for %discount off your first order:,Here is your code for %discount off your first order:
+Here is your code for %discount off your next order:,Here is your code for %discount off your next order:
+"Enter the code in the cart or at checkout. It is for one order, with this email address, and applies to the products that are not already discounted.","Enter the code in the cart or at checkout. It is for one order, with this email address, and applies to the products that are not already discounted."
+Valid until %expires.,Valid until %expires.
+Newsletter Coupon,Newsletter Coupon
+Codes,Codes
+"The popup and the store's newsletter forms only send a confirmation link; the address is subscribed when its owner confirms, and a new subscriber with no orders then gets one code, once per address. Already subscribed: no email at all. Existing subscribers, and anyone who unsubscribes and subscribes again, get no code.","The popup and the store's newsletter forms only send a confirmation link; the address is subscribed when its owner confirms, and a new subscriber with no orders then gets one code, once per address. Already subscribed: no email at all. Existing subscribers, and anyone who unsubscribes and subscribes again, get no code."
+Enabled,Enabled
+"The rule gives the discount and chooses the products it applies to. It needs Coupon ""Specific Coupon"" with ""Use Auto Generation"" ticked, Uses per Coupon 1, and, in Actions, the condition ""Product Has a Catalog Discount is No"". See Help.","The rule gives the discount and chooses the products it applies to. It needs Coupon ""Specific Coupon"" with ""Use Auto Generation"" ticked, Uses per Coupon 1, and, in Actions, the condition ""Product Has a Catalog Discount is No"". See Help."
+0 to 90. Days and hours both 0: the code does not expire.,0 to 90. Days and hours both 0: the code does not expire.
+Added to the days; 90 days is the most in all.,Added to the days; 90 days is the most in all.
+Code Valid Again when the Order Is Cancelled,Code Valid Again when the Order Is Cancelled
+"No: a code used on an order stays used, even if the order is cancelled. Yes: cancelling the order frees the code, until it expires. The setting of the order's store view applies.","No: a code used on an order stays used, even if the order is cancelled. Yes: cancelling the order frees the code, until it expires. The setting of the order's store view applies."
+Email Template,Email Template
+"Variables: name, code, discount, expires (empty when the code does not expire).","Variables: name, code, discount, expires (empty when the code does not expire)."
+Confirmation Email Template,Confirmation Email Template
+"Sent when someone enters an address in the popup or any newsletter form. Variables: name, confirm_url, days. Keep it free of offers: in some countries an offer in a confirmation email counts as advertising sent without consent.","Sent when someone enters an address in the popup or any newsletter form. Variables: name, confirm_url, days. Keep it free of offers: in some countries an offer in a confirmation email counts as advertising sent without consent."
+Email Sender,Email Sender
+Popup,Popup
+"{{discount}} in the texts becomes the rule's discount, e.g. 10% or 20,00 €. The popup is not shown in the cart and the checkout.","{{discount}} in the texts becomes the rule's discount, e.g. 10% or 20,00 €. The popup is not shown in the cart and the checkout."
+Show the Popup,Show the Popup
+No still sends codes to new subscribers from the store's other newsletter forms.,No still sends codes to new subscribers from the store's other newsletter forms.
+Show after (seconds),Show after (seconds)
+Show Again after Closing (days),Show Again after Closing (days)
+After a subscription from the popup it is not shown again in that browser.,After a subscription from the popup it is not shown again in that browser.
+Ask for the First Name (optional field),Ask for the First Name (optional field)
+Title,Title
+Text,Text
+Button,Button
+Text after Subscribing,Text after Subscribing
+"The one reply to every valid address, in the popup and the newsletter forms, so it never tells whether an address was subscribed or had orders.","The one reply to every valid address, in the popup and the newsletter forms, so it never tells whether an address was subscribed or had orders."
+Small Print,Small Print
+"Under the form, e.g. the privacy policy. Links (&lt;a href&gt;), &lt;strong&gt; and &lt;em&gt; are kept.","Under the form, e.g. the privacy policy. Links (&lt;a href&gt;), &lt;strong&gt; and &lt;em&gt; are kept."
+{{discount}} off your first order,{{discount}} off your first order
+"Subscribe to our newsletter and we will email you a code for {{discount}} off your first order, on every product that is not already discounted.","Subscribe to our newsletter and we will email you a code for {{discount}} off your first order, on every product that is not already discounted."
+Send me the code,Send me the code
+"Thank you! If this address is not subscribed yet, we have sent it an email to confirm the subscription; please also check your spam folder. Your code follows the confirmation.","Thank you! If this address is not subscribed yet, we have sent it an email to confirm the subscription; please also check your spam folder. Your code follows the confirmation."
+Asked from,Asked from
+Newsletter form,Newsletter form
+Request IP,Request IP
+Confirm IP,Confirm IP
+"Someone who confirmed once and then unsubscribed can subscribe again, with no new code: one confirmation email per unsubscription.","Someone who confirmed once and then unsubscribed can subscribe again, with no new code: one confirmation email per unsubscription."
+"Proof of consent is kept with each request: where it came from (popup or newsletter form), the time and visitor address of the request and of the confirmation, and the popup texts the visitor saw. The codes grid shows the source and both addresses.","Proof of consent is kept with each request: where it came from (popup or newsletter form), the time and visitor address of the request and of the confirmation, and the popup texts the visitor saw. The codes grid shows the source and both addresses."

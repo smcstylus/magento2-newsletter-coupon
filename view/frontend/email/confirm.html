@@ -1,0 +1,48 @@
+<!--
+/**
+ * SMCstylus_NewsletterCoupon – Email asking to confirm a subscription.
+ *
+ * Neutral on purpose: no offer in a confirmation email (German courts count it as
+ * advertising sent without consent, LG Stendal 22 S 87/20). The code comes after.
+ *
+ * @author    Mihai Calin Simion <simion.mihai.calin@gmail.com> | https://smcstylus.com
+ * @copyright Copyright (c) 2026 Mihai Calin Simion
+ * @license   MIT, see the LICENSE file
+ * @link      https://github.com/smcstylus/magento2-newsletter-coupon
+ */
+-->
+<!--@subject {{trans "Confirm your subscription to the %store_name newsletter" store_name=$store.frontend_name}} @-->
+<!--@vars {
+"var name":"First name, when one was typed",
+"var confirm_url":"Confirmation link",
+"var days":"Days the link stays valid",
+"var store.frontend_name":"Store name"
+} @-->
+{{template config_path="design/email/header_template"}}
+
+<table>
+    <tr class="email-intro">
+        <td>
+            {{if name}}
+            <p class="greeting">{{trans "Hello %name," name=$name}}</p>
+            {{else}}
+            <p class="greeting">{{trans "Hello,"}}</p>
+            {{/if}}
+            <p>{{trans "Someone entered this email address on %store_name to subscribe to the newsletter." store_name=$store.frontend_name}}</p>
+            <p><strong>{{trans "If it was not you, ignore this email: you will not be subscribed and will not hear from us again."}}</strong></p>
+            <p>{{trans "To confirm the subscription, open the link below and press the button on the page:"}}</p>
+        </td>
+    </tr>
+    <tr>
+        <td style="padding: 20px 0; text-align: center;">
+            <a href="{{var confirm_url}}" style="display: inline-block; padding: 12px 28px; background: #333333; color: #ffffff; text-decoration: none; font-weight: bold;">{{trans "Confirm My Subscription"}}</a>
+        </td>
+    </tr>
+    <tr>
+        <td>
+            <p>{{trans "The link is valid for %days days." days=$days}}</p>
+        </td>
+    </tr>
+</table>
+
+{{template config_path="design/email/footer_template"}}

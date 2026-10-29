@@ -1,0 +1,79 @@
+{
+    "name": "smcstylus/module-newsletter-coupon",
+    "description": "SMCstylus Newsletter Coupon (Magento 2) – a popup offers a discount for subscribing; each new subscriber without orders gets a unique, single-use code by email, tied to that address, valid for a set time and only on products without another discount. Codes can also be sent by hand from the admin, and every code is listed with its use.",
+    "type": "magento2-module",
+    "version": "1.2.1",
+    "license": "MIT",
+    "require": {
+        "php": "~8.1.0||~8.2.0||~8.3.0||~8.4.0",
+        "magento/framework": "*",
+        "magento/module-newsletter": "*",
+        "magento/module-sales-rule": "*",
+        "smcstylus/module-main-core": ">=1.13.0"
+    },
+    "autoload": {
+        "files": [
+            "registration.php"
+        ],
+        "psr-4": {
+            "SMCstylus\\NewsletterCoupon\\": ""
+        }
+    },
+    "authors": [
+        {
+            "name": "Mihai Calin Simion",
+            "email": "simion.mihai.calin@gmail.com",
+            "homepage": "https://smcstylus.com",
+            "role": "Lead Developer"
+        },
+        {
+            "name": "SMCstylus Dev Team",
+            "homepage": "https://www.smcstylus.com/",
+            "role": "Maintainer"
+        }
+    ],
+    "support": {
+        "issues": "https://github.com/smcstylus/magento2-newsletter-coupon/issues",
+        "source": "https://github.com/smcstylus/magento2-newsletter-coupon"
+    },
+    "homepage": "https://github.com/smcstylus/magento2-newsletter-coupon",
+    "minimum-stability": "stable",
+    "prefer-stable": true,
+    "extra": {
+        "map": [
+            [
+                "*",
+                "SMCstylus/NewsletterCoupon"
+            ]
+        ],
+        "smcstylus": {
+            "icon_class": "ri-coupon-3-line",
+            "menu_group": "marketing",
+            "urls": {
+                "repository": "https://github.com/smcstylus/magento2-newsletter-coupon",
+                "docs": "https://github.com/smcstylus/magento2-newsletter-coupon#readme",
+                "changelog": "https://github.com/smcstylus/magento2-newsletter-coupon/blob/main/CHANGELOG.md"
+            },
+            "release_date": "2026-10-29",
+            "magento": {
+                "min": "2.4.6",
+                "maxTested": "2.4.6-p15"
+            },
+            "php": {
+                "min": "8.1",
+                "maxTested": "8.1"
+            },
+            "requires": [
+                "SMCstylus_MainCore>=1.13.0"
+            ],
+            "keywords": [
+                "magento2",
+                "newsletter",
+                "coupon",
+                "popup",
+                "discount",
+                "smcstylus"
+            ]
+        }
+    }
+}

@@ -1,0 +1,174 @@
+On this store,In questo negozio
+What it does,Cosa fa
+A popup,Un popup
+"Offers the discount for subscribing, after a few seconds, with texts per store view. Not shown in the cart and the checkout.","Offre lo sconto per l'iscrizione dopo alcuni secondi, con testi per ogni store view. Non viene mostrato nel carrello e nel checkout."
+One code per address,Un codice per indirizzo
+"The popup and the newsletter forms send a confirmation link; once the owner confirms, a new subscriber with no orders gets a unique code. Already subscribed: no email. +tags and Gmail dots do not make a new address.","Il popup e i moduli newsletter inviano un link di conferma; quando il titolare dell'indirizzo conferma, un nuovo iscritto senza ordini riceve un codice univoco. Già iscritto: nessuna email. Gli alias +tag e i punti di Gmail non creano un nuovo indirizzo."
+Tied to the address,Legato all'indirizzo
+"The code works once, with the address it was sent to, on a first order, before it expires.","Il codice funziona una sola volta, con l'indirizzo a cui è stato inviato, su un primo ordine, prima della scadenza."
+No double discounts,Nessun doppio sconto
+"The rule condition ""Product Has a Catalog Discount is No"" leaves out products with a special price, a catalog rule or a tier price.","La condizione della regola ""Il prodotto ha uno sconto di catalogo è No"" esclude i prodotti con prezzo speciale, regola di catalogo o prezzo scalare."
+Codes by hand,Codici manuali
+"Send a Code generates a code for any address, with its own discount and validity.","Invia un codice genera un codice per qualsiasi indirizzo, con sconto e validità propri."
+Every code listed,Ogni codice in elenco
+"Name, email, code, expiry and the order it was used on, with CSV export.","Nome, email, codice, scadenza e ordine su cui è stato usato, con esportazione CSV."
+Create the cart price rule,Crea la regola prezzo del carrello
+"Marketing > Cart Price Rules: Specific Coupon with Use Auto Generation, Uses per Coupon 1, the discount, and in Actions ""Product Has a Catalog Discount is No"" plus the categories it is for.","Marketing > Regole prezzo carrello: Coupon specifico con Usa generazione automatica, Utilizzi per coupon 1, lo sconto e, in Azioni, ""Il prodotto ha uno sconto di catalogo è No"" più le categorie interessate."
+Choose it per store view,Scegliere per store view
+"Stores > Configuration > SMCstylus > Newsletter Coupon: enable, choose the rule, the validity and the popup texts.","Negozi > Configurazione > SMCstylus > Newsletter Coupon: abilitare, scegliere la regola, la validità e i testi del popup."
+Check the email,Controlla l'email
+"Subscribe with an address of yours, then find the code under SMCstylus Tools > Newsletter Coupon > Codes.","Iscriversi con un proprio indirizzo, poi trovare il codice in SMCstylus Tools > Newsletter Coupon > Codici."
+%1 codes issued,%1 codici emessi
+"By subscription and by hand, on every store view.","Tramite iscrizione e manualmente, su tutte le store view."
+%1 codes used,%1 codici usati
+See SMCstylus Tools > Newsletter Coupon > Codes.,Vedere SMCstylus Tools > Newsletter Coupon > Codici.
+Newsletter Coupon Codes,Codici Newsletter Coupon
+Send a Code,Invia un codice
+Yes,Sì
+No,No
+ID,ID
+Created,Creato
+Name,Nome
+Email,Email
+Code,Codice
+Store View,Store view
+Source,Origine
+Subscription,Iscrizione
+Sent by hand,Inviato manualmente
+First Order Only,Solo primo ordine
+Email Sent,Email inviata
+Confirmed,Confermato
+Expires,Scade
+Used,Usato
+Order,Ordine
+Note,Nota
+CSV,CSV
+Generate and Send,Genera e invia
+Send a Discount Code,Invia un codice sconto
+The code is generated from the rule and emailed at once. It works only with this email address and only once. The person is not subscribed to the newsletter.,Il codice viene generato dalla regola e inviato subito via email. Funziona solo con questo indirizzo email e una sola volta. La persona non viene iscritta alla newsletter.
+"The language of the email, and the store the code is for.",La lingua dell'email e il negozio a cui è destinato il codice.
+Discount (Cart Price Rule),Sconto (regola prezzo del carrello)
+Valid for (days),Valido per (giorni)
+and (hours),e (ore)
+Days and hours both 0: the code does not expire. 90 days is the most.,Giorni e ore entrambi 0: il codice non scade. Il massimo è 90 giorni.
+Yes: refused if the address already has an order.,Sì: rifiutato se l'indirizzo ha già un ordine.
+"For the admin only, e.g. who the code is for.","Solo per l'amministratore, ad es. a chi è destinato il codice."
+1. The cart price rule,1. La regola prezzo del carrello
+"The discount itself is a Magento cart price rule, so everything Magento offers there applies: percentage or fixed amount, websites, customer groups, the products it is for. Create it under Marketing > Cart Price Rules:","Lo sconto è una regola prezzo del carrello di Magento, quindi vale tutto ciò che Magento offre: percentuale o importo fisso, siti web, gruppi di clienti, prodotti interessati. Si crea in Marketing > Regole prezzo carrello:"
+"Coupon: Specific Coupon, with ""Use Auto Generation"" ticked. Each code is generated from the rule when it is sent.","Coupon: Coupon specifico, con ""Usa generazione automatica"" spuntato. Ogni codice viene generato dalla regola al momento dell'invio."
+Uses per Coupon: 1. Uses per Customer: 1.,Utilizzi per coupon: 1. Utilizzi per cliente: 1.
+"Customer Groups: all those who can buy, NOT LOGGED IN included (guests).","Gruppi di clienti: tutti quelli che possono acquistare, compreso NOT LOGGED IN (ospiti)."
+"Actions > Apply: Percent of product price discount, with the percentage.","Azioni > Applica: Sconto percentuale sul prezzo del prodotto, con la percentuale."
+"Actions > ""Apply the rule only to cart items matching the following conditions"": ""Product Has a Catalog Discount is No"" (under Price), plus any category conditions, e.g. ""Category is not Samples, Accessories"".","Azioni > ""Applica la regola solo agli articoli del carrello che soddisfano le seguenti condizioni"": ""Il prodotto ha uno sconto di catalogo è No"" (sotto Prezzo), più eventuali condizioni di categoria, ad es. ""La categoria non è Campioni, Accessori""."
+"Discard subsequent rules: Yes, so no other rule adds to the discount.","Scarta le regole successive: Sì, così nessun'altra regola si aggiunge allo sconto."
+"""Product Has a Catalog Discount"" is Yes when the product sells below its regular price: a special price within its dates, a catalog price rule, or a tier price for the quantity in the cart. For configurable and bundle products the products actually bought are checked. Magento accepts one coupon code per cart, so the code never adds to another code.","""Il prodotto ha uno sconto di catalogo"" è Sì quando il prodotto è venduto sotto il prezzo normale: un prezzo speciale nel suo periodo di validità, una regola prezzo di catalogo o un prezzo scalare per la quantità nel carrello. Per i prodotti configurabili e i bundle si controllano i prodotti effettivamente acquistati. Magento accetta un solo codice coupon per carrello, quindi il codice non si somma mai a un altro codice."
+"2. Settings, per store view","2. Impostazioni, per store view"
+"Stores > Configuration > SMCstylus > Newsletter Coupon. Every setting can differ per website and store view: one store can give 10% and another 15%, with its own rule.","Negozi > Configurazione > SMCstylus > Newsletter Coupon. Ogni impostazione può essere diversa per sito web e store view: un negozio può offrire il 10% e un altro il 15%, con una regola propria."
+"Codes: enable, the rule, and how long a code is valid: days (0 to 90) and hours; both 0 for a code that does not expire.","Codici: abilita, la regola e per quanto tempo un codice è valido: giorni (da 0 a 90) e ore; entrambi 0 per un codice che non scade."
+Code Valid Again when the Order Is Cancelled: No (default) keeps the code used; Yes frees it until it expires.,Codice di nuovo valido se l'ordine viene annullato: No (predefinito) lascia il codice come usato; Sì lo libera fino alla scadenza.
+"Email: the template (Marketing > Email Templates, based on ""Newsletter Coupon: Your Code"") and the sender.","Email: il modello (Marketing > Modelli email, basato su ""Newsletter Coupon: Your Code"") e il mittente."
+"Popup: whether it is shown, after how many seconds, how many days it stays away once closed, the optional first-name field, and the texts. {{discount}} becomes the rule's discount.","Popup: se viene mostrato, dopo quanti secondi, per quanti giorni resta nascosto dopo la chiusura, il campo facoltativo del nome e i testi. {{discount}} diventa lo sconto della regola."
+3. Who gets a code,3. Chi riceve un codice
+"The popup and every newsletter form of the store (the footer, CMS blocks: anything posting to newsletter/subscriber/new) do not subscribe anyone. They email the address a confirmation link; the address is subscribed when its owner opens the link and presses the button on the page, and a new subscriber then gets the code. The visitor always reads the same reply, so it never tells whether an address was subscribed or had orders.","Il popup e tutti i moduli newsletter del negozio (il footer, i blocchi CMS: qualsiasi modulo che invia a newsletter/subscriber/new) non iscrivono nessuno. Inviano all'indirizzo un link di conferma; l'indirizzo viene iscritto quando il suo titolare apre il link e preme il pulsante nella pagina, e un nuovo iscritto riceve poi il codice. Il visitatore legge sempre la stessa risposta, quindi non viene mai indicato se un indirizzo era iscritto o aveva ordini."
+An address already subscribed gets no email at all.,Un indirizzo già iscritto non riceve alcuna email.
+"One confirmation email per address: an address that already asked, confirmed or got a code gets no other, and a new request changes nothing. The link works once and for 7 days; requests nobody confirmed are deleted after 7 days, and only then can the address ask again.","Una sola e-mail di conferma per indirizzo: un indirizzo che ha già fatto richiesta, ha confermato o ha ricevuto un codice non ne riceve altre, e una nuova richiesta non cambia nulla. Il link funziona una sola volta e per 7 giorni; le richieste non confermate vengono eliminate dopo 7 giorni e solo allora l'indirizzo può richiedere di nuovo."
+The link opens a page with a button: mail scanners that open links do not subscribe anyone.,Il link apre una pagina con un pulsante: gli scanner di posta che aprono i link non iscrivono nessuno.
+"A new account with the newsletter box ticked is subscribed as Magento does it, and gets the code at once.",Un nuovo account con la casella della newsletter selezionata viene iscritto come fa Magento e riceve subito il codice.
+"Nothing for existing subscribers, nor for anyone who unsubscribes and subscribes again.","Nulla per gli iscritti esistenti, né per chi annulla l'iscrizione e si iscrive di nuovo."
+"Nothing for an address, or a customer account, that already has an order (cancelled orders do not count).","Nulla per un indirizzo, o un account cliente, che ha già un ordine (gli ordini annullati non contano)."
+"One code per address in its life. Addresses are compared without case, +tags and, for Gmail, dots: jane.doe+shop@gmail.com is janedoe@gmail.com.","Un codice per indirizzo nell'arco della sua vita. Gli indirizzi vengono confrontati senza distinzione tra maiuscole e minuscole, senza +tag e, per Gmail, senza punti: jane.doe+shop@gmail.com è janedoe@gmail.com."
+4. Using the code,4. Uso del codice
+"The customer enters the code in the cart or at checkout. It is refused, with the reason, when it was used already, when it has expired, when the order's email is not the one the code was sent to, or, for a first-order code, when the address already has an order. A guest's cart has no email yet: those two checks run again when the order is placed, and the order is stopped with the reason until the code is removed.","Il cliente inserisce il codice nel carrello o al checkout. Viene rifiutato, con il motivo, se è già stato usato, se è scaduto, se l'email dell'ordine non è quella a cui il codice è stato inviato o, per un codice da primo ordine, se l'indirizzo ha già un ordine. Il carrello di un ospite non ha ancora un'email: questi due controlli vengono rieseguiti quando l'ordine viene effettuato, e l'ordine viene bloccato con il motivo finché il codice non viene rimosso."
+"When no product in the cart qualifies (all discounted, or outside the rule's categories) the customer reads that the code applies only to eligible products that are not already discounted.","Quando nessun prodotto nel carrello è idoneo (tutti scontati, o fuori dalle categorie della regola), il cliente legge che il codice si applica solo ai prodotti idonei non già scontati."
+"Magento itself frees a coupon when its order is cancelled. The module keeps its own record, so a used code stays used unless ""Code Valid Again when the Order Is Cancelled"" is Yes.","Magento stesso libera un coupon quando il suo ordine viene annullato. Il modulo tiene un proprio registro, quindi un codice usato resta usato, a meno che ""Codice di nuovo valido se l'ordine viene annullato"" sia Sì."
+5. Sending a code by hand,5. Invio manuale di un codice
+"SMCstylus Tools > Newsletter Coupon > Send a Code: an address, an optional name, the store view (the email's language), the rule, the validity, whether it is for a first order only, and a note for yourself. The code is generated and emailed at once, and works only with that address. The person is not subscribed to the newsletter.","SMCstylus Tools > Newsletter Coupon > Invia un codice: un indirizzo, un nome facoltativo, la store view (la lingua dell'email), la regola, la validità, se è solo per un primo ordine e una nota per uso interno. Il codice viene generato e inviato subito via email, e funziona solo con quell'indirizzo. La persona non viene iscritta alla newsletter."
+6. The list of codes,6. L'elenco dei codici
+"SMCstylus Tools > Newsletter Coupon > Codes lists every code: name, email, code, store view, source, whether the email left, expiry, when it was used and on which order. Filter and export to CSV. A subscription waiting for confirmation shows without a code.","SMCstylus Tools > Newsletter Coupon > Codici elenca ogni codice: nome, email, codice, store view, origine, se l'email è partita, scadenza, quando è stato usato e su quale ordine. Filtrare ed esportare in CSV. Un'iscrizione in attesa di conferma appare senza codice."
+The list holds names and email addresses: give the role only to people who may see customer data.,L'elenco contiene nomi e indirizzi email: assegnare il ruolo solo a chi può vedere i dati dei clienti.
+7. Protection,7. Protezione
+"Nobody is subscribed without confirming from their own mailbox, and an address already subscribed gets no email.","Nessuno viene iscritto senza confermare dalla propria casella di posta, e un indirizzo già iscritto non riceve alcuna email."
+"A hidden field catches robots, and one visitor address can try 20 times an hour. Behind Cloudflare the visitor's own address counts: Cloudflare's CF-Connecting-IP header, believed only when the request really comes from Cloudflare's networks.","Un campo nascosto blocca i robot, e un indirizzo del visitatore può fare 20 tentativi all'ora. Dietro Cloudflare conta l'indirizzo reale del visitatore: l'intestazione CF-Connecting-IP di Cloudflare, considerata solo quando la richiesta arriva davvero dalle reti di Cloudflare."
+"One confirmation email per address (again only after an unconfirmed link expired) and one code email in its life, so the forms cannot be used to send mail repeatedly.","Una sola e-mail di conferma per indirizzo (di nuovo solo dopo la scadenza di un link non confermato) e una sola e-mail con il codice in tutta la sua vita, quindi i moduli non possono essere usati per inviare e-mail ripetutamente."
+"With SMCstylus Google Captcha the popup can be protected too, without changing either module: in its custom forms add the selector .smc-nlc__form and the path /smcnewslettercoupon/subscribe/index (per store view if needed). Remove the two lines to turn it off. The popup sends the captcha's token with the form and asks for a new one on every try.","Con SMCstylus Google Captcha si può proteggere anche il popup, senza modificare nessuno dei due moduli: nei suoi moduli personalizzati aggiungere il selettore .smc-nlc__form e il percorso /smcnewslettercoupon/subscribe/index (per store view, se serve). Eliminare le due righe per disattivarlo. Il popup invia il token del captcha con il modulo e ne chiede uno nuovo a ogni tentativo."
+Something went wrong with the subscription.,Qualcosa è andato storto con l'iscrizione.
+SMCstylus Newsletter Coupon - About,SMCstylus Newsletter Coupon - Informazioni
+Please enter a valid email address.,Inserisca un indirizzo email valido.
+Code %1 was sent to %2.,Il codice %1 è stato inviato a %2.
+"Code %1 was created, but the email could not be sent; see var/log/smcstylus_newslettercoupon.log. Give the code to %2 yourself.","Il codice %1 è stato creato, ma non è stato possibile inviare l'email; vedere var/log/smcstylus_newslettercoupon.log. Comunicare il codice a %2 personalmente."
+SMCstylus Newsletter Coupon - Help,SMCstylus Newsletter Coupon - Guida
+Confirm Your Subscription,Conferma l'iscrizione
+This confirmation link is not valid any more. Subscribe again to get a new one.,Questo link di conferma non è più valido. Si iscriva di nuovo per riceverne uno nuovo.
+Your subscription is confirmed. Thank you!,La Sua iscrizione è confermata. Grazie!
+Your discount code is on its way to your inbox.,Il Suo codice sconto sta arrivando nella Sua casella di posta.
+-- Choose a rule --,-- Scegliere una regola --
+%1 - inactive,%1 - inattiva
+"Sorry, but the administrator denied subscription for guests. Please <a href=""%1"">register</a>.","Spiacenti, l'amministratore non consente l'iscrizione agli ospiti. Si <a href=""%1"">registri</a>."
+Too many attempts. Please try again later.,Troppi tentativi. Riprovi più tardi.
+This code has already been used.,Questo codice è già stato utilizzato.
+This code has expired.,Questo codice è scaduto.
+This code was sent to another email address. Use it with the address it was sent to.,Questo codice è stato inviato a un altro indirizzo email. Lo utilizzi con l'indirizzo a cui è stato inviato.
+This code is for a first order only.,Questo codice è valido solo per un primo ordine.
+"Cart price rule %1 cannot give codes on this store view: it must be active, on the store's website, with Use Auto Generation.","La regola prezzo del carrello %1 non può fornire codici su questa store view: deve essere attiva, sul sito web del negozio, con Usa generazione automatica."
+No code was generated.,Nessun codice è stato generato.
+Product Has a Catalog Discount,Il prodotto ha uno sconto di catalogo
+%1 Remove the discount code to place the order.,%1 Rimuova il codice sconto per effettuare l'ordine.
+This code applies only to eligible products that are not already discounted.,Questo codice si applica solo ai prodotti idonei che non sono già scontati.
+Price,Prezzo
+Confirm the newsletter subscription of %1.,Conferma l'iscrizione alla newsletter di %1.
+Confirm My Subscription,Conferma la mia iscrizione
+Did not ask for it? Leave this page: nothing happens without the button.,Non l'ha richiesto? Lasci questa pagina: senza il pulsante non accade nulla.
+Close,Chiudi
+First name (optional),Nome (facoltativo)
+Confirm your subscription to the %store_name newsletter,Confermi l'iscrizione alla newsletter di %store_name
+"Hello %name,","Buongiorno %name,"
+"Hello,","Buongiorno,"
+Someone entered this email address on %store_name to subscribe to the newsletter.,Qualcuno ha inserito questo indirizzo email su %store_name per iscriversi alla newsletter.
+"If it was not you, ignore this email: you will not be subscribed and will not hear from us again.","Se non è stato Lei, ignori questa email: non verrà iscritto e non riceverà più nostre comunicazioni."
+"To confirm the subscription, open the link below and press the button on the page:","Per confermare l'iscrizione, apra il link qui sotto e prema il pulsante nella pagina:"
+The link is valid for %days days.,Il link è valido per %days giorni.
+Your %discount discount code,Il Suo codice sconto %discount
+Thank you for subscribing to the %store_name newsletter.,Grazie per essersi iscritto alla newsletter di %store_name.
+Here is your code for %discount off your first order:,Ecco il Suo codice per %discount di sconto sul primo ordine:
+Here is your code for %discount off your next order:,Ecco il Suo codice per %discount di sconto sul prossimo ordine:
+"Enter the code in the cart or at checkout. It is for one order, with this email address, and applies to the products that are not already discounted.","Inserisca il codice nel carrello o al checkout. Vale per un solo ordine, con questo indirizzo email, e si applica ai prodotti non già scontati."
+Valid until %expires.,Valido fino al %expires.
+Newsletter Coupon,Newsletter Coupon
+Codes,Codici
+"The popup and the store's newsletter forms only send a confirmation link; the address is subscribed when its owner confirms, and a new subscriber with no orders then gets one code, once per address. Already subscribed: no email at all. Existing subscribers, and anyone who unsubscribes and subscribes again, get no code.","Il popup e i moduli newsletter del negozio inviano soltanto un link di conferma; l'indirizzo viene iscritto quando il suo titolare conferma, e un nuovo iscritto senza ordini riceve poi un solo codice, una volta per indirizzo. Già iscritto: nessuna email. Gli iscritti esistenti, e chi annulla l'iscrizione e si iscrive di nuovo, non ricevono alcun codice."
+Enabled,Abilitato
+"The rule gives the discount and chooses the products it applies to. It needs Coupon ""Specific Coupon"" with ""Use Auto Generation"" ticked, Uses per Coupon 1, and, in Actions, the condition ""Product Has a Catalog Discount is No"". See Help.","La regola fornisce lo sconto e sceglie i prodotti a cui si applica. Richiede Coupon ""Coupon specifico"" con ""Usa generazione automatica"" spuntato, Utilizzi per coupon 1 e, in Azioni, la condizione ""Il prodotto ha uno sconto di catalogo è No"". Vedi la Guida."
+0 to 90. Days and hours both 0: the code does not expire.,Da 0 a 90. Giorni e ore entrambi 0: il codice non scade.
+Added to the days; 90 days is the most in all.,Aggiunte ai giorni; 90 giorni è il massimo complessivo.
+Code Valid Again when the Order Is Cancelled,Codice di nuovo valido se l'ordine viene annullato
+"No: a code used on an order stays used, even if the order is cancelled. Yes: cancelling the order frees the code, until it expires. The setting of the order's store view applies.","No: un codice usato su un ordine resta usato, anche se l'ordine viene annullato. Sì: l'annullamento dell'ordine libera il codice fino alla scadenza. Vale l'impostazione della store view dell'ordine."
+Email Template,Modello email
+"Variables: name, code, discount, expires (empty when the code does not expire).","Variabili: name, code, discount, expires (vuota quando il codice non scade)."
+Confirmation Email Template,Modello email di conferma
+"Sent when someone enters an address in the popup or any newsletter form. Variables: name, confirm_url, days. Keep it free of offers: in some countries an offer in a confirmation email counts as advertising sent without consent.","Inviata quando qualcuno inserisce un indirizzo nel popup o in un modulo newsletter. Variabili: name, confirm_url, days. Non inserire offerte: in alcuni paesi un'offerta in un'e-mail di conferma è considerata pubblicità inviata senza consenso."
+Email Sender,Mittente email
+Popup,Popup
+"{{discount}} in the texts becomes the rule's discount, e.g. 10% or 20,00 €. The popup is not shown in the cart and the checkout.","{{discount}} nei testi diventa lo sconto della regola, ad es. 10% o 20,00 €. Il popup non viene mostrato nel carrello e nel checkout."
+Show the Popup,Mostra il popup
+No still sends codes to new subscribers from the store's other newsletter forms.,No continua a inviare codici ai nuovi iscritti dagli altri moduli newsletter del negozio.
+Show after (seconds),Mostra dopo (secondi)
+Show Again after Closing (days),Mostra di nuovo dopo la chiusura (giorni)
+After a subscription from the popup it is not shown again in that browser.,"Dopo un'iscrizione dal popup, non viene più mostrato in quel browser."
+Ask for the First Name (optional field),Chiedi il nome (campo facoltativo)
+Title,Titolo
+Text,Testo
+Button,Pulsante
+Text after Subscribing,Testo dopo l'iscrizione
+"The one reply to every valid address, in the popup and the newsletter forms, so it never tells whether an address was subscribed or had orders.","L'unica risposta per ogni indirizzo valido, nel popup e nei moduli newsletter, così non indica mai se un indirizzo era iscritto o aveva ordini."
+Small Print,Note legali
+"Under the form, e.g. the privacy policy. Links (&lt;a href&gt;), &lt;strong&gt; and &lt;em&gt; are kept.","Sotto il modulo, ad es. l'informativa sulla privacy. Link (&lt;a href&gt;), &lt;strong&gt; e &lt;em&gt; vengono mantenuti."
+{{discount}} off your first order,{{discount}} di sconto sul primo ordine
+"Subscribe to our newsletter and we will email you a code for {{discount}} off your first order, on every product that is not already discounted.","Si iscriva alla nostra newsletter e Le invieremo via email un codice per {{discount}} di sconto sul primo ordine, su ogni prodotto non già scontato."
+Send me the code,Inviami il codice
+"Thank you! If this address is not subscribed yet, we have sent it an email to confirm the subscription; please also check your spam folder. Your code follows the confirmation.","Grazie! Se questo indirizzo non è ancora iscritto, gli abbiamo inviato un'e-mail per confermare l'iscrizione; La preghiamo di controllare anche la cartella spam. Il Suo codice arriverà dopo la conferma."
+Asked from,Richiesto da
+Newsletter form,Modulo newsletter
+Request IP,IP della richiesta
+Confirm IP,IP della conferma
+"Someone who confirmed once and then unsubscribed can subscribe again, with no new code: one confirmation email per unsubscription.","Chi ha confermato una volta e poi ha annullato l'iscrizione può iscriversi di nuovo, senza un nuovo codice: una sola e-mail di conferma per ogni annullamento."
+"Proof of consent is kept with each request: where it came from (popup or newsletter form), the time and visitor address of the request and of the confirmation, and the popup texts the visitor saw. The codes grid shows the source and both addresses.","Per ogni richiesta viene conservata la prova del consenso: la provenienza (popup o modulo newsletter), l'ora e l'indirizzo IP del visitatore alla richiesta e alla conferma, e i testi del popup che ha visto. La griglia dei codici mostra la provenienza ed entrambi gli indirizzi."

@@ -1,0 +1,174 @@
+On this store,Pe acest magazin
+What it does,Ce face
+A popup,Un popup
+"Offers the discount for subscribing, after a few seconds, with texts per store view. Not shown in the cart and the checkout.","Oferă reducerea pentru abonare, după câteva secunde, cu texte pentru fiecare vizualizare de magazin. Nu apare în coș și la finalizarea comenzii."
+One code per address,Un cod pentru fiecare adresă
+"The popup and the newsletter forms send a confirmation link; once the owner confirms, a new subscriber with no orders gets a unique code. Already subscribed: no email. +tags and Gmail dots do not make a new address.","Fereastra popup și formularele de newsletter trimit un link de confirmare; după ce proprietarul îl confirmă, un abonat nou fără comenzi primește un cod unic. Dacă adresa este deja abonată, nu se trimite niciun email. Etichetele +tag și punctele din adresele Gmail nu creează o adresă nouă."
+Tied to the address,Legat de adresă
+"The code works once, with the address it was sent to, on a first order, before it expires.","Codul funcționează o singură dată, cu adresa la care a fost trimis, la o primă comandă, înainte de expirare."
+No double discounts,Fără reduceri cumulate
+"The rule condition ""Product Has a Catalog Discount is No"" leaves out products with a special price, a catalog rule or a tier price.","Condiția regulii „Produsul are o reducere din catalog este Nu” exclude produsele cu preț special, regulă de catalog sau preț pe trepte."
+Codes by hand,Coduri trimise manual
+"Send a Code generates a code for any address, with its own discount and validity.","Send a Code generează un cod pentru orice adresă, cu reducerea și valabilitatea proprii."
+Every code listed,Toate codurile listate
+"Name, email, code, expiry and the order it was used on, with CSV export.","Nume, email, cod, expirare și comanda pe care a fost folosit, cu export CSV."
+Create the cart price rule,Creați regula de preț pentru coș
+"Marketing > Cart Price Rules: Specific Coupon with Use Auto Generation, Uses per Coupon 1, the discount, and in Actions ""Product Has a Catalog Discount is No"" plus the categories it is for.","Marketing > Cart Price Rules: Specific Coupon cu Use Auto Generation, Uses per Coupon 1, reducerea și, la Actions, „Produsul are o reducere din catalog este Nu” plus categoriile pentru care se aplică."
+Choose it per store view,Alegeți-o pentru fiecare vizualizare de magazin
+"Stores > Configuration > SMCstylus > Newsletter Coupon: enable, choose the rule, the validity and the popup texts.","Stores > Configuration > SMCstylus > Newsletter Coupon: activați modulul, alegeți regula, valabilitatea și textele popup-ului."
+Check the email,Verificați emailul
+"Subscribe with an address of yours, then find the code under SMCstylus Tools > Newsletter Coupon > Codes.","Abonați-vă cu o adresă proprie, apoi găsiți codul la SMCstylus Tools > Newsletter Coupon > Codes."
+%1 codes issued,%1 coduri emise
+"By subscription and by hand, on every store view.","Prin abonare și manual, pe toate vizualizările de magazin."
+%1 codes used,%1 coduri folosite
+See SMCstylus Tools > Newsletter Coupon > Codes.,Vezi SMCstylus Tools > Newsletter Coupon > Codes.
+Newsletter Coupon Codes,Coduri Newsletter Coupon
+Send a Code,Trimite un cod
+Yes,Da
+No,Nu
+ID,ID
+Created,Creat
+Name,Nume
+Email,Email
+Code,Cod
+Store View,Vizualizare magazin
+Source,Sursă
+Subscription,Abonare
+Sent by hand,Trimis manual
+First Order Only,Doar prima comandă
+Email Sent,Email trimis
+Confirmed,Confirmat
+Expires,Expiră
+Used,Folosit
+Order,Comandă
+Note,Notă
+CSV,CSV
+Generate and Send,Generează și trimite
+Send a Discount Code,Trimite un cod de reducere
+The code is generated from the rule and emailed at once. It works only with this email address and only once. The person is not subscribed to the newsletter.,Codul este generat din regulă și trimis imediat prin email. Funcționează doar cu această adresă de email și o singură dată. Persoana nu este abonată la newsletter.
+"The language of the email, and the store the code is for.",Limba emailului și magazinul pentru care este codul.
+Discount (Cart Price Rule),Reducere (regulă de preț pentru coș)
+Valid for (days),Valabil (zile)
+and (hours),și (ore)
+Days and hours both 0: the code does not expire. 90 days is the most.,"Zile și ore, ambele 0: codul nu expiră. Maximum 90 de zile."
+Yes: refused if the address already has an order.,Da: refuzat dacă adresa are deja o comandă.
+"For the admin only, e.g. who the code is for.","Doar pentru administrator, de exemplu cui îi este destinat codul."
+1. The cart price rule,1. Regula de preț pentru coș
+"The discount itself is a Magento cart price rule, so everything Magento offers there applies: percentage or fixed amount, websites, customer groups, the products it is for. Create it under Marketing > Cart Price Rules:","Reducerea în sine este o regulă de preț pentru coș din Magento, deci se aplică tot ce oferă Magento acolo: procent sau sumă fixă, website-uri, grupuri de clienți, produsele vizate. Creați-o la Marketing > Cart Price Rules:"
+"Coupon: Specific Coupon, with ""Use Auto Generation"" ticked. Each code is generated from the rule when it is sent.","Coupon: Specific Coupon, cu „Use Auto Generation” bifat. Fiecare cod este generat din regulă în momentul trimiterii."
+Uses per Coupon: 1. Uses per Customer: 1.,Uses per Coupon: 1. Uses per Customer: 1.
+"Customer Groups: all those who can buy, NOT LOGGED IN included (guests).","Customer Groups: toate grupurile care pot cumpăra, inclusiv NOT LOGGED IN (vizitatori)."
+"Actions > Apply: Percent of product price discount, with the percentage.","Actions > Apply: Percent of product price discount, cu procentul."
+"Actions > ""Apply the rule only to cart items matching the following conditions"": ""Product Has a Catalog Discount is No"" (under Price), plus any category conditions, e.g. ""Category is not Samples, Accessories"".","Actions > „Apply the rule only to cart items matching the following conditions”: „Produsul are o reducere din catalog este Nu” (la Price), plus eventualele condiții de categorie, de exemplu „Category is not Samples, Accessories”."
+"Discard subsequent rules: Yes, so no other rule adds to the discount.","Discard subsequent rules: Yes, pentru ca nicio altă regulă să nu adauge reducere."
+"""Product Has a Catalog Discount"" is Yes when the product sells below its regular price: a special price within its dates, a catalog price rule, or a tier price for the quantity in the cart. For configurable and bundle products the products actually bought are checked. Magento accepts one coupon code per cart, so the code never adds to another code.","„Produsul are o reducere din catalog” este Da atunci când produsul se vinde sub prețul obișnuit: preț special în intervalul său de date, regulă de preț din catalog sau preț pe trepte pentru cantitatea din coș. Pentru produsele configurabile și pachete se verifică produsele efectiv cumpărate. Magento acceptă un singur cod de cupon pe coș, deci codul nu se adaugă niciodată peste alt cod."
+"2. Settings, per store view","2. Setări, pentru fiecare vizualizare de magazin"
+"Stores > Configuration > SMCstylus > Newsletter Coupon. Every setting can differ per website and store view: one store can give 10% and another 15%, with its own rule.","Stores > Configuration > SMCstylus > Newsletter Coupon. Fiecare setare poate diferi pe website și pe vizualizare de magazin: un magazin poate oferi 10%, iar altul 15%, cu regula proprie."
+"Codes: enable, the rule, and how long a code is valid: days (0 to 90) and hours; both 0 for a code that does not expire.","Coduri: activare, regula și cât timp este valabil un cod: zile (0 până la 90) și ore; ambele 0 pentru un cod care nu expiră."
+Code Valid Again when the Order Is Cancelled: No (default) keeps the code used; Yes frees it until it expires.,Cod valabil din nou când comanda este anulată: Nu (implicit) păstrează codul ca folosit; Da îl eliberează până la expirare.
+"Email: the template (Marketing > Email Templates, based on ""Newsletter Coupon: Your Code"") and the sender.","Email: șablonul (Marketing > Email Templates, pe baza lui „Newsletter Coupon: Your Code”) și expeditorul."
+"Popup: whether it is shown, after how many seconds, how many days it stays away once closed, the optional first-name field, and the texts. {{discount}} becomes the rule's discount.","Popup: dacă este afișat, după câte secunde, câte zile nu mai apare după ce a fost închis, câmpul opțional pentru prenume și textele. {{discount}} devine reducerea regulii."
+3. Who gets a code,3. Cine primește un cod
+"The popup and every newsletter form of the store (the footer, CMS blocks: anything posting to newsletter/subscriber/new) do not subscribe anyone. They email the address a confirmation link; the address is subscribed when its owner opens the link and presses the button on the page, and a new subscriber then gets the code. The visitor always reads the same reply, so it never tells whether an address was subscribed or had orders.","Fereastra popup și toate formularele de newsletter ale magazinului (subsolul paginii, blocurile CMS: orice trimite date către newsletter/subscriber/new) nu abonează pe nimeni. Ele trimit adresei un link de confirmare; adresa este abonată când proprietarul ei deschide linkul și apasă butonul de pe pagină, iar abonatul nou primește apoi codul. Vizitatorul citește mereu același răspuns, deci acesta nu arată niciodată dacă o adresă a fost abonată sau dacă avea comenzi."
+An address already subscribed gets no email at all.,O adresă deja abonată nu primește niciun email.
+"One confirmation email per address: an address that already asked, confirmed or got a code gets no other, and a new request changes nothing. The link works once and for 7 days; requests nobody confirmed are deleted after 7 days, and only then can the address ask again.","Un singur email de confirmare pe adresă: o adresă care a cerut deja, a confirmat sau a primit un cod nu mai primește altul, iar o cerere nouă nu schimbă nimic. Linkul funcționează o singură dată și 7 zile; cererile neconfirmate se șterg după 7 zile și abia atunci adresa poate cere din nou."
+The link opens a page with a button: mail scanners that open links do not subscribe anyone.,Linkul deschide o pagină cu un buton: scanerele de email care deschid linkurile nu abonează pe nimeni.
+"A new account with the newsletter box ticked is subscribed as Magento does it, and gets the code at once.",Un cont nou cu caseta de newsletter bifată este abonat așa cum procedează Magento și primește imediat codul.
+"Nothing for existing subscribers, nor for anyone who unsubscribes and subscribes again.",Nimic pentru abonații existenți și nici pentru cei care se dezabonează și se abonează din nou.
+"Nothing for an address, or a customer account, that already has an order (cancelled orders do not count).",Nimic pentru o adresă sau un cont de client care are deja o comandă (comenzile anulate nu se iau în calcul).
+"One code per address in its life. Addresses are compared without case, +tags and, for Gmail, dots: jane.doe+shop@gmail.com is janedoe@gmail.com.","Un cod pentru fiecare adresă, pe toată durata ei de viață. Adresele sunt comparate fără deosebire de majuscule, fără +tag-uri și, pentru Gmail, fără puncte: jane.doe+shop@gmail.com este janedoe@gmail.com."
+4. Using the code,4. Folosirea codului
+"The customer enters the code in the cart or at checkout. It is refused, with the reason, when it was used already, when it has expired, when the order's email is not the one the code was sent to, or, for a first-order code, when the address already has an order. A guest's cart has no email yet: those two checks run again when the order is placed, and the order is stopped with the reason until the code is removed.","Clientul introduce codul în coș sau la finalizarea comenzii. Codul este refuzat, cu motivul, dacă a fost deja folosit, dacă a expirat, dacă emailul comenzii nu este cel la care a fost trimis codul sau, pentru un cod valabil la prima comandă, dacă adresa are deja o comandă. Coșul unui vizitator nu are încă un email: aceste două verificări se repetă la plasarea comenzii, iar comanda este oprită, cu motivul, până când codul este eliminat."
+"When no product in the cart qualifies (all discounted, or outside the rule's categories) the customer reads that the code applies only to eligible products that are not already discounted.","Când niciun produs din coș nu se califică (toate sunt reduse sau în afara categoriilor regulii), clientul citește că acest cod se aplică doar produselor eligibile care nu sunt deja reduse."
+"Magento itself frees a coupon when its order is cancelled. The module keeps its own record, so a used code stays used unless ""Code Valid Again when the Order Is Cancelled"" is Yes.","Magento eliberează singur un cupon când comanda sa este anulată. Modulul își păstrează propria evidență, deci un cod folosit rămâne folosit, în afară de cazul în care „Cod valabil din nou când comanda este anulată” este Da."
+5. Sending a code by hand,5. Trimiterea manuală a unui cod
+"SMCstylus Tools > Newsletter Coupon > Send a Code: an address, an optional name, the store view (the email's language), the rule, the validity, whether it is for a first order only, and a note for yourself. The code is generated and emailed at once, and works only with that address. The person is not subscribed to the newsletter.","SMCstylus Tools > Newsletter Coupon > Send a Code: o adresă, un nume opțional, vizualizarea de magazin (limba emailului), regula, valabilitatea, dacă este valabil doar pentru prima comandă și o notă pentru dumneavoastră. Codul este generat și trimis imediat prin email și funcționează doar cu acea adresă. Persoana nu este abonată la newsletter."
+6. The list of codes,6. Lista codurilor
+"SMCstylus Tools > Newsletter Coupon > Codes lists every code: name, email, code, store view, source, whether the email left, expiry, when it was used and on which order. Filter and export to CSV. A subscription waiting for confirmation shows without a code.","SMCstylus Tools > Newsletter Coupon > Codes listează fiecare cod: nume, email, cod, vizualizare de magazin, sursă, dacă emailul a fost trimis, expirare, când a fost folosit și pe ce comandă. Puteți filtra și exporta în CSV. O abonare care așteaptă confirmarea apare fără cod."
+The list holds names and email addresses: give the role only to people who may see customer data.,Lista conține nume și adrese de email: acordați rolul doar persoanelor care au voie să vadă datele clienților.
+7. Protection,7. Protecție
+"Nobody is subscribed without confirming from their own mailbox, and an address already subscribed gets no email.","Nimeni nu este abonat fără să confirme din propria căsuță de email, iar o adresă deja abonată nu primește niciun email."
+"A hidden field catches robots, and one visitor address can try 20 times an hour. Behind Cloudflare the visitor's own address counts: Cloudflare's CF-Connecting-IP header, believed only when the request really comes from Cloudflare's networks.","Un câmp ascuns prinde roboții, iar de pe o adresă de vizitator se pot face 20 de încercări pe oră. În spatele Cloudflare contează adresa reală a vizitatorului: antetul CF-Connecting-IP al Cloudflare, crezut doar când cererea vine într-adevăr din rețelele Cloudflare."
+"One confirmation email per address (again only after an unconfirmed link expired) and one code email in its life, so the forms cannot be used to send mail repeatedly.","Un singur email de confirmare pe adresă (din nou doar după ce un link neconfirmat a expirat) și un singur email cu cod în toată viața ei, deci formularele nu pot fi folosite pentru a trimite mesaje în mod repetat."
+"With SMCstylus Google Captcha the popup can be protected too, without changing either module: in its custom forms add the selector .smc-nlc__form and the path /smcnewslettercoupon/subscribe/index (per store view if needed). Remove the two lines to turn it off. The popup sends the captcha's token with the form and asks for a new one on every try.","Cu SMCstylus Google Captcha poate fi protejat și popup-ul, fără a modifica vreunul dintre module: în formularele personalizate ale acestuia adăugați selectorul .smc-nlc__form și calea /smcnewslettercoupon/subscribe/index (pe store view, dacă e nevoie). Ștergeți cele două rânduri pentru a o opri. Popup-ul trimite tokenul captcha odată cu formularul și cere unul nou la fiecare încercare."
+Something went wrong with the subscription.,Ceva nu a funcționat la abonare.
+SMCstylus Newsletter Coupon - About,SMCstylus Newsletter Coupon - Despre
+Please enter a valid email address.,Introduceți o adresă de email validă.
+Code %1 was sent to %2.,Codul %1 a fost trimis la %2.
+"Code %1 was created, but the email could not be sent; see var/log/smcstylus_newslettercoupon.log. Give the code to %2 yourself.","Codul %1 a fost creat, dar emailul nu a putut fi trimis; vedeți var/log/smcstylus_newslettercoupon.log. Dați singur codul lui %2."
+SMCstylus Newsletter Coupon - Help,SMCstylus Newsletter Coupon - Ajutor
+Confirm Your Subscription,Confirmați abonarea dumneavoastră
+This confirmation link is not valid any more. Subscribe again to get a new one.,Acest link de confirmare nu mai este valabil. Abonați-vă din nou pentru a primi unul nou.
+Your subscription is confirmed. Thank you!,Abonarea dumneavoastră a fost confirmată. Vă mulțumim!
+Your discount code is on its way to your inbox.,Codul dumneavoastră de reducere este în drum spre căsuța de email.
+-- Choose a rule --,-- Alegeți o regulă --
+%1 - inactive,%1 - inactivă
+"Sorry, but the administrator denied subscription for guests. Please <a href=""%1"">register</a>.","Ne pare rău, dar administratorul a dezactivat abonarea pentru vizitatori. Vă rugăm să vă <a href=""%1"">înregistrați</a>."
+Too many attempts. Please try again later.,Prea multe încercări. Vă rugăm să încercați din nou mai târziu.
+This code has already been used.,Acest cod a fost deja folosit.
+This code has expired.,Acest cod a expirat.
+This code was sent to another email address. Use it with the address it was sent to.,Acest cod a fost trimis la o altă adresă de email. Folosiți-l cu adresa la care a fost trimis.
+This code is for a first order only.,Acest cod este valabil doar pentru prima comandă.
+"Cart price rule %1 cannot give codes on this store view: it must be active, on the store's website, with Use Auto Generation.","Regula de preț pentru coș %1 nu poate oferi coduri pe această vizualizare de magazin: trebuie să fie activă, pe website-ul magazinului, cu Use Auto Generation."
+No code was generated.,Nu a fost generat niciun cod.
+Product Has a Catalog Discount,Produsul are o reducere din catalog
+%1 Remove the discount code to place the order.,%1 Eliminați codul de reducere pentru a plasa comanda.
+This code applies only to eligible products that are not already discounted.,Acest cod se aplică doar produselor eligibile care nu sunt deja reduse.
+Price,Preț
+Confirm the newsletter subscription of %1.,Confirmați abonarea la newsletter a adresei %1.
+Confirm My Subscription,Confirmă abonarea mea
+Did not ask for it? Leave this page: nothing happens without the button.,Nu ați cerut dumneavoastră acest lucru? Părăsiți această pagină: nu se întâmplă nimic fără apăsarea butonului.
+Close,Închide
+First name (optional),Prenume (opțional)
+Confirm your subscription to the %store_name newsletter,Confirmați abonarea la newsletterul %store_name
+"Hello %name,","Bună ziua, %name,"
+"Hello,","Bună ziua,"
+Someone entered this email address on %store_name to subscribe to the newsletter.,Cineva a introdus această adresă de email pe %store_name pentru a se abona la newsletter.
+"If it was not you, ignore this email: you will not be subscribed and will not hear from us again.","Dacă nu dumneavoastră ați făcut această cerere, ignorați acest email: nu veți fi abonat și nu veți mai primi niciun mesaj de la noi."
+"To confirm the subscription, open the link below and press the button on the page:","Pentru a confirma abonarea, deschideți linkul de mai jos și apăsați butonul de pe pagină:"
+The link is valid for %days days.,Linkul este valabil %days zile.
+Your %discount discount code,Codul dumneavoastră de reducere de %discount
+Thank you for subscribing to the %store_name newsletter.,Vă mulțumim că v-ați abonat la newsletterul %store_name.
+Here is your code for %discount off your first order:,Iată codul dumneavoastră pentru o reducere de %discount la prima comandă:
+Here is your code for %discount off your next order:,Iată codul dumneavoastră pentru o reducere de %discount la următoarea comandă:
+"Enter the code in the cart or at checkout. It is for one order, with this email address, and applies to the products that are not already discounted.","Introduceți codul în coș sau la finalizarea comenzii. Este valabil pentru o singură comandă, cu această adresă de email, și se aplică produselor care nu sunt deja reduse."
+Valid until %expires.,Valabil până la %expires.
+Newsletter Coupon,Newsletter Coupon
+Codes,Coduri
+"The popup and the store's newsletter forms only send a confirmation link; the address is subscribed when its owner confirms, and a new subscriber with no orders then gets one code, once per address. Already subscribed: no email at all. Existing subscribers, and anyone who unsubscribes and subscribes again, get no code.","Fereastra popup și formularele de newsletter ale magazinului trimit doar un link de confirmare; adresa este abonată când proprietarul ei confirmă, iar un abonat nou fără comenzi primește apoi un singur cod, o dată pe adresă. Dacă adresa este deja abonată, nu se trimite niciun email. Abonații existenți și cei care se dezabonează și se abonează din nou nu primesc cod."
+Enabled,Activat
+"The rule gives the discount and chooses the products it applies to. It needs Coupon ""Specific Coupon"" with ""Use Auto Generation"" ticked, Uses per Coupon 1, and, in Actions, the condition ""Product Has a Catalog Discount is No"". See Help.","Regula oferă reducerea și alege produsele la care se aplică. Are nevoie de Coupon „Specific Coupon” cu „Use Auto Generation” bifat, Uses per Coupon 1 și, la Actions, condiția „Produsul are o reducere din catalog este Nu”. Vezi Ajutor."
+0 to 90. Days and hours both 0: the code does not expire.,"0 până la 90. Zile și ore, ambele 0: codul nu expiră."
+Added to the days; 90 days is the most in all.,Se adaugă la zile; 90 de zile este maximul în total.
+Code Valid Again when the Order Is Cancelled,Cod valabil din nou când comanda este anulată
+"No: a code used on an order stays used, even if the order is cancelled. Yes: cancelling the order frees the code, until it expires. The setting of the order's store view applies.","Nu: un cod folosit la o comandă rămâne folosit, chiar dacă comanda este anulată. Da: anularea comenzii eliberează codul, până la expirare. Se aplică setarea vizualizării de magazin a comenzii."
+Email Template,Șablon de email
+"Variables: name, code, discount, expires (empty when the code does not expire).","Variabile: name, code, discount, expires (gol când codul nu expiră)."
+Confirmation Email Template,Șablon email de confirmare
+"Sent when someone enters an address in the popup or any newsletter form. Variables: name, confirm_url, days. Keep it free of offers: in some countries an offer in a confirmation email counts as advertising sent without consent.","Trimis când cineva introduce o adresă în popup sau în orice formular de newsletter. Variabile: name, confirm_url, days. Nu includeți oferte: în unele țări o ofertă într-un email de confirmare este considerată reclamă trimisă fără consimțământ."
+Email Sender,Expeditor email
+Popup,Popup
+"{{discount}} in the texts becomes the rule's discount, e.g. 10% or 20,00 €. The popup is not shown in the cart and the checkout.","{{discount}} din texte devine reducerea regulii, de exemplu 10% sau 20,00 €. Popup-ul nu apare în coș și la finalizarea comenzii."
+Show the Popup,Afișează popup-ul
+No still sends codes to new subscribers from the store's other newsletter forms.,Nu continuă să trimită coduri noilor abonați din celelalte formulare de newsletter ale magazinului.
+Show after (seconds),Afișare după (secunde)
+Show Again after Closing (days),Afișare din nou după închidere (zile)
+After a subscription from the popup it is not shown again in that browser.,"După o abonare din popup, acesta nu mai apare în acel browser."
+Ask for the First Name (optional field),Cere prenumele (câmp opțional)
+Title,Titlu
+Text,Text
+Button,Buton
+Text after Subscribing,Text după abonare
+"The one reply to every valid address, in the popup and the newsletter forms, so it never tells whether an address was subscribed or had orders.","Răspunsul unic pentru orice adresă validă, în fereastra popup și în formularele de newsletter, astfel încât nu arată niciodată dacă o adresă a fost abonată sau dacă avea comenzi."
+Small Print,Text mărunt
+"Under the form, e.g. the privacy policy. Links (&lt;a href&gt;), &lt;strong&gt; and &lt;em&gt; are kept.","Sub formular, de exemplu politica de confidențialitate. Linkurile (&lt;a href&gt;), &lt;strong&gt; și &lt;em&gt; sunt păstrate."
+{{discount}} off your first order,Reducere de {{discount}} la prima comandă
+"Subscribe to our newsletter and we will email you a code for {{discount}} off your first order, on every product that is not already discounted.","Abonați-vă la newsletterul nostru și vă trimitem prin email un cod pentru o reducere de {{discount}} la prima comandă, la toate produsele care nu sunt deja reduse."
+Send me the code,Trimiteți-mi codul
+"Thank you! If this address is not subscribed yet, we have sent it an email to confirm the subscription; please also check your spam folder. Your code follows the confirmation.","Vă mulțumim! Dacă această adresă nu este încă abonată, i-am trimis un email pentru confirmarea abonării; vă rugăm să verificați și folderul Spam. Codul vine după confirmare."
+Asked from,Cerut din
+Newsletter form,Formular de newsletter
+Request IP,IP cerere
+Confirm IP,IP confirmare
+"Someone who confirmed once and then unsubscribed can subscribe again, with no new code: one confirmation email per unsubscription.","Cine a confirmat o dată și apoi s-a dezabonat se poate abona din nou, fără cod nou: un singur email de confirmare pentru fiecare dezabonare."
+"Proof of consent is kept with each request: where it came from (popup or newsletter form), the time and visitor address of the request and of the confirmation, and the popup texts the visitor saw. The codes grid shows the source and both addresses.","Pentru fiecare cerere se păstrează dovada consimțământului: de unde a venit (popup sau formular de newsletter), ora și adresa IP a vizitatorului la cerere și la confirmare, precum și textele popup-ului pe care le-a văzut. Tabelul de coduri arată sursa și ambele adrese."

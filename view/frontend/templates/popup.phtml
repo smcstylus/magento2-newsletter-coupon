@@ -1,0 +1,45 @@
+<?php
+/**
+ * SMCstylus_NewsletterCoupon – Subscription popup.
+ *
+ * @author    Mihai Calin Simion <simion.mihai.calin@gmail.com> | https://smcstylus.com
+ * @copyright Copyright (c) 2026 Mihai Calin Simion
+ * @license   MIT, see the LICENSE file
+ * @link      https://github.com/smcstylus/magento2-newsletter-coupon
+ */
+
+/** @var \SMCstylus\NewsletterCoupon\Block\Popup $block */
+/** @var \Magento\Framework\Escaper $escaper */
+$note = $block->getText('note');
+?>
+<div class="smc-nlc" hidden
+     data-mage-init='<?= $escaper->escapeHtmlAttr(json_encode(['SMCstylus_NewsletterCoupon/js/popup' => $block->getWidgetConfig()])) ?>'>
+    <div class="smc-nlc__panel" tabindex="-1" role="dialog" aria-modal="true" aria-labelledby="smc-nlc-title">
+        <button type="button" class="smc-nlc__close" data-role="close"
+                aria-label="<?= $escaper->escapeHtmlAttr(__('Close')) ?>">&times;</button>
+        <h2 class="smc-nlc__title" id="smc-nlc-title"><?= $escaper->escapeHtml($block->getText('title')) ?></h2>
+        <p class="smc-nlc__text"><?= nl2br($escaper->escapeHtml($block->getText('text'))) ?></p>
+        <form class="smc-nlc__form" method="post" novalidate
+              action="<?= $escaper->escapeUrl($block->getWidgetConfig()['url']) ?>">
+            <?php if ($block->asksName()): ?>
+                <label class="smc-nlc__label">
+                    <span><?= $escaper->escapeHtml(__('First name (optional)')) ?></span>
+                    <input type="text" name="name" maxlength="50" autocomplete="given-name">
+                </label>
+            <?php endif; ?>
+            <label class="smc-nlc__label">
+                <span><?= $escaper->escapeHtml(__('Email')) ?></span>
+                <input type="email" name="email" required autocomplete="email">
+            </label>
+            <label class="smc-nlc__trap" aria-hidden="true">
+                <span>Website</span>
+                <input type="text" name="website" tabindex="-1" autocomplete="off">
+            </label>
+            <button type="submit" class="action primary smc-nlc__button"><?= $escaper->escapeHtml($block->getText('button')) ?></button>
+        </form>
+        <p class="smc-nlc__message" data-role="message" role="status" aria-live="polite"></p>
+        <?php if ($note !== ''): ?>
+            <p class="smc-nlc__note"><?= nl2br($escaper->escapeHtml($note, ['a', 'strong', 'em', 'b', 'i'])) ?></p>
+        <?php endif; ?>
+    </div>
+</div>

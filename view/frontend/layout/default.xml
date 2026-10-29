@@ -1,0 +1,23 @@
+<?xml version="1.0"?>
+<!--
+/**
+ * SMCstylus_NewsletterCoupon – Popup on every storefront page.
+ *
+ * @author    Mihai Calin Simion <simion.mihai.calin@gmail.com> | https://smcstylus.com
+ * @copyright Copyright (c) 2026 Mihai Calin Simion
+ * @license   MIT, see the LICENSE file
+ * @link      https://github.com/smcstylus/magento2-newsletter-coupon
+ */
+-->
+<page xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+      xsi:noNamespaceSchemaLocation="urn:magento:framework:View/Layout/etc/page_configuration.xsd">
+    <head>
+        <css src="SMCstylus_NewsletterCoupon::css/popup.css"/>
+    </head>
+    <body>
+        <referenceContainer name="before.body.end">
+            <block class="SMCstylus\NewsletterCoupon\Block\Popup" name="smcstylus.newsletter.coupon.popup"
+                   template="SMCstylus_NewsletterCoupon::popup.phtml"/>
+        </referenceContainer>
+    </body>
+</page>

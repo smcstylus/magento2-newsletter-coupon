@@ -1,0 +1,33 @@
+<?xml version="1.0"?>
+<!--
+/**
+ * SMCstylus_NewsletterCoupon – Admin Menu Configuration.
+ *
+ * @author    Mihai Calin Simion <simion.mihai.calin@gmail.com> | https://smcstylus.com
+ * @copyright Copyright (c) 2026 Mihai Calin Simion
+ * @license   MIT, see the LICENSE file
+ * @link      https://github.com/smcstylus/magento2-newsletter-coupon
+ */
+-->
+<config xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+        xsi:noNamespaceSchemaLocation="urn:magento:module:Magento_Backend:etc/menu.xsd">
+    <menu>
+        <add id="SMCstylus_NewsletterCoupon::section" title="Newsletter Coupon" module="SMCstylus_NewsletterCoupon"
+             parent="SMCstylus_MainCore::root" sortOrder="250" resource="Magento_Backend::admin"/>
+        <add id="SMCstylus_NewsletterCoupon::codes" title="Codes" module="SMCstylus_NewsletterCoupon"
+             parent="SMCstylus_NewsletterCoupon::section" action="smcnewslettercoupon/code/index" sortOrder="251"
+             resource="SMCstylus_NewsletterCoupon::codes"/>
+        <add id="SMCstylus_NewsletterCoupon::send" title="Send a Code" module="SMCstylus_NewsletterCoupon"
+             parent="SMCstylus_NewsletterCoupon::section" action="smcnewslettercoupon/code/send" sortOrder="252"
+             resource="SMCstylus_NewsletterCoupon::send"/>
+        <add id="SMCstylus_NewsletterCoupon::config" title="Configuration" module="SMCstylus_NewsletterCoupon"
+             parent="SMCstylus_NewsletterCoupon::section" action="adminhtml/system_config/edit/section/smc_newsletter_coupon"
+             sortOrder="253" resource="SMCstylus_NewsletterCoupon::config"/>
+        <add id="SMCstylus_NewsletterCoupon::help" title="Help" module="SMCstylus_NewsletterCoupon"
+             parent="SMCstylus_NewsletterCoupon::section" action="smcnewslettercoupon/help/index" sortOrder="254"
+             resource="SMCstylus_NewsletterCoupon::help"/>
+        <add id="SMCstylus_NewsletterCoupon::about" title="About" module="SMCstylus_NewsletterCoupon"
+             parent="SMCstylus_NewsletterCoupon::section" action="smcnewslettercoupon/about/index" sortOrder="255"
+             resource="SMCstylus_NewsletterCoupon::about"/>
+    </menu>
+</config>

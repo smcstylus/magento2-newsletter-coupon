@@ -1,0 +1,56 @@
+<!--
+/**
+ * SMCstylus_NewsletterCoupon – Email with the code.
+ *
+ * @author    Mihai Calin Simion <simion.mihai.calin@gmail.com> | https://smcstylus.com
+ * @copyright Copyright (c) 2026 Mihai Calin Simion
+ * @license   MIT, see the LICENSE file
+ * @link      https://github.com/smcstylus/magento2-newsletter-coupon
+ */
+-->
+<!--@subject {{trans "Your %discount discount code" discount=$discount}} @-->
+<!--@vars {
+"var name":"First name",
+"var code":"Discount code",
+"var discount":"Discount, e.g. 10%",
+"var expires":"Expiry date, empty when the code does not expire",
+"var subscribed":"1 when the code came with a newsletter subscription, empty when sent from the admin",
+"var first_order":"1 when the code is for a first order only",
+"var store.frontend_name":"Store name"
+} @-->
+{{template config_path="design/email/header_template"}}
+
+<table>
+    <tr class="email-intro">
+        <td>
+            {{if name}}
+            <p class="greeting">{{trans "Hello %name," name=$name}}</p>
+            {{else}}
+            <p class="greeting">{{trans "Hello,"}}</p>
+            {{/if}}
+            {{depend subscribed}}
+            <p>{{trans "Thank you for subscribing to the %store_name newsletter." store_name=$store.frontend_name}}</p>
+            {{/depend}}
+            {{if first_order}}
+            <p>{{trans "Here is your code for %discount off your first order:" discount=$discount}}</p>
+            {{else}}
+            <p>{{trans "Here is your code for %discount off your next order:" discount=$discount}}</p>
+            {{/if}}
+        </td>
+    </tr>
+    <tr>
+        <td style="padding: 20px 0; text-align: center;">
+            <span style="display: inline-block; padding: 14px 28px; border: 2px dashed #333333; font-size: 24px; font-weight: bold; letter-spacing: 3px;">{{var code}}</span>
+        </td>
+    </tr>
+    <tr>
+        <td>
+            <p>{{trans "Enter the code in the cart or at checkout. It is for one order, with this email address, and applies to the products that are not already discounted."}}</p>
+            {{depend expires}}
+            <p><strong>{{trans "Valid until %expires." expires=$expires}}</strong></p>
+            {{/depend}}
+        </td>
+    </tr>
+</table>
+
+{{template config_path="design/email/footer_template"}}

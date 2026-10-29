@@ -1,0 +1,23 @@
+<?xml version="1.0"?>
+<!--
+/**
+ * SMCstylus_NewsletterCoupon – Confirmation page layout.
+ *
+ * Never cached: every link is someone's own.
+ *
+ * @author    Mihai Calin Simion <simion.mihai.calin@gmail.com> | https://smcstylus.com
+ * @copyright Copyright (c) 2026 Mihai Calin Simion
+ * @license   MIT, see the LICENSE file
+ * @link      https://github.com/smcstylus/magento2-newsletter-coupon
+ */
+-->
+<page xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" layout="1column"
+      xsi:noNamespaceSchemaLocation="urn:magento:framework:View/Layout/etc/page_configuration.xsd">
+    <body>
+        <referenceBlock name="smcstylus.newsletter.coupon.popup" remove="true"/>
+        <referenceContainer name="content">
+            <block class="SMCstylus\NewsletterCoupon\Block\Confirm" name="smcstylus.newsletter.coupon.confirm"
+                   template="SMCstylus_NewsletterCoupon::confirm.phtml" cacheable="false"/>
+        </referenceContainer>
+    </body>
+</page>

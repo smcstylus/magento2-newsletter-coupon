@@ -1,0 +1,49 @@
+<?xml version="1.0"?>
+<!--
+/**
+ * SMCstylus_NewsletterCoupon – Database Schema.
+ *
+ * @author    Mihai Calin Simion <simion.mihai.calin@gmail.com> | https://smcstylus.com
+ * @copyright Copyright (c) 2026 Mihai Calin Simion
+ * @license   MIT, see the LICENSE file
+ * @link      https://github.com/smcstylus/magento2-newsletter-coupon
+ */
+-->
+<schema xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+        xsi:noNamespaceSchemaLocation="urn:magento:framework:Setup/Declaration/Schema/etc/schema.xsd">
+    <table name="smcstylus_newsletter_coupon" resource="default" engine="innodb" comment="SMCstylus Newsletter Coupon - Codes">
+        <column xsi:type="int" name="code_id" unsigned="true" nullable="false" identity="true" comment="Code ID"/>
+        <column xsi:type="varchar" name="coupon_code" length="64" nullable="true" comment="Coupon code, empty while the subscription awaits confirmation"/>
+        <column xsi:type="varchar" name="email" length="255" nullable="false" comment="Email as entered"/>
+        <column xsi:type="varchar" name="email_key" length="255" nullable="false" comment="Email without case, +tag or Gmail dots"/>
+        <column xsi:type="varchar" name="name" length="255" nullable="true" comment="Name"/>
+        <column xsi:type="smallint" name="store_id" unsigned="true" nullable="false" default="0" comment="Store view"/>
+        <column xsi:type="varchar" name="source" length="16" nullable="false" default="subscription" comment="subscription or manual"/>
+        <column xsi:type="int" name="rule_id" unsigned="true" nullable="true" comment="Cart price rule"/>
+        <column xsi:type="smallint" name="first_order_only" unsigned="true" nullable="false" default="1" comment="Only for a first order"/>
+        <column xsi:type="varchar" name="note" length="255" nullable="true" comment="Admin note"/>
+        <column xsi:type="smallint" name="mail_sent" unsigned="true" nullable="false" default="0" comment="Email sent"/>
+        <column xsi:type="timestamp" name="created_at" on_update="false" nullable="false" default="CURRENT_TIMESTAMP" comment="Created"/>
+        <column xsi:type="datetime" name="issued_at" nullable="true" comment="Code issued (UTC)"/>
+        <column xsi:type="datetime" name="expires_at" nullable="true" comment="Expires (UTC), empty for never"/>
+        <column xsi:type="datetime" name="used_at" nullable="true" comment="Used (UTC)"/>
+        <column xsi:type="varchar" name="confirm_token" length="64" nullable="true" comment="SHA-256 of the confirmation link token"/>
+        <column xsi:type="datetime" name="confirm_sent_at" nullable="true" comment="Confirmation email sent (UTC)"/>
+        <column xsi:type="datetime" name="confirmed_at" nullable="true" comment="Subscription confirmed (UTC)"/>
+        <column xsi:type="varchar" name="request_source" length="16" nullable="true" comment="Consent proof: popup or form"/>
+        <column xsi:type="varchar" name="request_ip" length="45" nullable="true" comment="Consent proof: visitor address of the request"/>
+        <column xsi:type="varchar" name="confirm_ip" length="45" nullable="true" comment="Consent proof: visitor address of the confirmation"/>
+        <column xsi:type="text" name="consent_text" nullable="true" comment="Consent proof: the popup texts the visitor saw"/>
+        <column xsi:type="int" name="order_id" unsigned="true" nullable="true" comment="Order ID"/>
+        <column xsi:type="varchar" name="order_increment_id" length="50" nullable="true" comment="Order number"/>
+        <constraint xsi:type="primary" referenceId="PRIMARY">
+            <column name="code_id"/>
+        </constraint>
+        <constraint xsi:type="unique" referenceId="SMCSTYLUS_NEWSLETTER_COUPON_COUPON_CODE">
+            <column name="coupon_code"/>
+        </constraint>
+        <index referenceId="SMCSTYLUS_NEWSLETTER_COUPON_EMAIL_KEY" indexType="btree">
+            <column name="email_key"/>
+        </index>
+    </table>
+</schema>
