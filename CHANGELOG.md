@@ -4,6 +4,12 @@ All notable changes to this module are documented in this file.
 
 The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 
+## [1.2.2] - 2026-10-31
+
+- The popup button now reads "Subscribe to the newsletter" (translated) instead of "Send me the
+  code": the button only starts the subscription, the code comes after the email confirmation.
+  Stores that typed their own button text in the admin keep it.
+
 ## [1.2.1] - 2026-10-29
 
 First public release, under the MIT licence. Needs SMCstylus Main Core 1.13.0 or later.

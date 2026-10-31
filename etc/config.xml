@@ -31,7 +31,7 @@
                 <ask_name>1</ask_name>
                 <title>{{discount}} off your first order</title>
                 <text>Subscribe to our newsletter and we will email you a code for {{discount}} off your first order, on every product that is not already discounted.</text>
-                <button>Send me the code</button>
+                <button>Subscribe to the newsletter</button>
                 <success>Thank you! If this address is not subscribed yet, we have sent it an email to confirm the subscription; please also check your spam folder. Your code follows the confirmation.</success>
             </popup>
         </smc_newsletter_coupon>

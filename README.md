@@ -18,7 +18,7 @@
 
 <br>
 
-<a href="media/readme/popup.png"><img src="media/readme/popup.png" alt="The subscription popup over a storefront: title with the discount, first name and email fields, a Send me the code button and the small print" width="900"></a>
+<a href="media/readme/popup.png"><img src="media/readme/popup.png" alt="The subscription popup over a storefront: title with the discount, first name and email fields, a Subscribe to the newsletter button and the small print" width="900"></a>
 
 <sub>The popup: the discount comes from the cart price rule, the texts are set per store view (demo store).</sub>
 
