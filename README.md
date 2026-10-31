@@ -202,10 +202,12 @@ before uninstalling.
 
 ## Links
 
-- [Repository](https://github.com/smcstylus/magento2-newsletter-coupon)
-- [Documentation](https://github.com/smcstylus/magento2-newsletter-coupon#readme)
-- [Changelog](https://github.com/smcstylus/magento2-newsletter-coupon/blob/main/CHANGELOG.md)
+- Repository: <https://github.com/smcstylus/magento2-newsletter-coupon>
+- Changelog: [CHANGELOG.md](CHANGELOG.md)
+- Issues: <https://github.com/smcstylus/magento2-newsletter-coupon/issues>
 
 ## License
 
-[MIT](LICENSE) © Mihai Calin Simion · [simion.mihai.calin@gmail.com](mailto:simion.mihai.calin@gmail.com) · [smcstylus.com](https://smcstylus.com) · [github.com/smcstylus](https://github.com/smcstylus)
+MIT. See [LICENSE](LICENSE).
+
+© Mihai Calin Simion · [simion.mihai.calin@gmail.com](mailto:simion.mihai.calin@gmail.com) · [smcstylus.com](https://smcstylus.com) · [github.com/smcstylus](https://github.com/smcstylus)
