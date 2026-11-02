@@ -19,6 +19,10 @@
     <type name="Magento\Quote\Model\CouponManagement">
         <plugin name="smcstylus_newslettercoupon_message" type="SMCstylus\NewsletterCoupon\Plugin\CouponMessage"/>
     </type>
+    <!-- Cart totals: the rule's label once, not again after "Discount (label)"; after Magento's coupon_label_plugin -->
+    <type name="Magento\Quote\Model\Cart\CartTotalRepository">
+        <plugin name="smcstylus_newslettercoupon_totals_label" type="SMCstylus\NewsletterCoupon\Plugin\CartTotalsLabel" sortOrder="100"/>
+    </type>
     <!-- The "Product Has a Catalog Discount" condition in the rules' Actions -->
     <type name="Magento\SalesRule\Model\Rule\Condition\Product\Combine">
         <plugin name="smcstylus_newslettercoupon_condition" type="SMCstylus\NewsletterCoupon\Plugin\ConditionOption"/>

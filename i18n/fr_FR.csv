@@ -173,3 +173,8 @@ Confirm IP,IP de la confirmation
 "Someone who confirmed once and then unsubscribed can subscribe again, with no new code: one confirmation email per unsubscription.","Une personne qui a confirmé une fois puis s'est désabonnée peut se réabonner, sans nouveau code : un seul e-mail de confirmation par désabonnement."
 "Proof of consent is kept with each request: where it came from (popup or newsletter form), the time and visitor address of the request and of the confirmation, and the popup texts the visitor saw. The codes grid shows the source and both addresses.","Une preuve du consentement est conservée pour chaque demande : sa provenance (popup ou formulaire de newsletter), l'heure et l'adresse IP du visiteur lors de la demande et de la confirmation, ainsi que les textes de la popup qu'il a vus. La grille des codes affiche la provenance et les deux adresses."
 "Labels: a label for every store view, in its language (for example ""Newsletter coupon""). The cart and the order show it as ""Discount (label)""; without a label Magento shows the rule's description there instead.","Libellés : un libellé pour chaque vue de magasin, dans sa langue (par exemple « Coupon newsletter »). Le panier et la commande l'affichent comme « Remise (libellé) » ; sans libellé, Magento y affiche la description de la règle."
+About,À propos
+About Page,Page À propos
+Configuration,Configuration
+Help,Aide
+SMCstylus Modules,Modules SMCstylus

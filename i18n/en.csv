@@ -173,3 +173,8 @@ Confirm IP,Confirm IP
 "Someone who confirmed once and then unsubscribed can subscribe again, with no new code: one confirmation email per unsubscription.","Someone who confirmed once and then unsubscribed can subscribe again, with no new code: one confirmation email per unsubscription."
 "Proof of consent is kept with each request: where it came from (popup or newsletter form), the time and visitor address of the request and of the confirmation, and the popup texts the visitor saw. The codes grid shows the source and both addresses.","Proof of consent is kept with each request: where it came from (popup or newsletter form), the time and visitor address of the request and of the confirmation, and the popup texts the visitor saw. The codes grid shows the source and both addresses."
 "Labels: a label for every store view, in its language (for example ""Newsletter coupon""). The cart and the order show it as ""Discount (label)""; without a label Magento shows the rule's description there instead.","Labels: a label for every store view, in its language (for example ""Newsletter coupon""). The cart and the order show it as ""Discount (label)""; without a label Magento shows the rule's description there instead."
+About,About
+About Page,About Page
+Configuration,Configuration
+Help,Help
+SMCstylus Modules,SMCstylus Modules

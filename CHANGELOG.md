@@ -4,6 +4,12 @@ All notable changes to this module are documented in this file.
 
 The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 
+## [1.2.4] - 2026-11-02
+
+- Cart page: the label of the module's cart price rule is shown once, not again right after
+  "Discount (label)".
+- Admin menu and role resources translated in Romanian, French, German and Italian.
+
 ## [1.2.3] - 2026-11-02
 
 - Help and README: give the cart price rule a label for every store view, in its language. The cart

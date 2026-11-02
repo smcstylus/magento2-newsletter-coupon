@@ -2,7 +2,7 @@
     "name": "smcstylus/module-newsletter-coupon",
     "description": "SMCstylus Newsletter Coupon (Magento 2) – a popup offers a discount for subscribing; each new subscriber without orders gets a unique, single-use code by email, tied to that address, valid for a set time and only on products without another discount. Codes can also be sent by hand from the admin, and every code is listed with its use.",
     "type": "magento2-module",
-    "version": "1.2.3",
+    "version": "1.2.4",
     "license": "MIT",
     "require": {
         "php": "~8.1.0||~8.2.0||~8.3.0||~8.4.0",
