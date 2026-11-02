@@ -2,7 +2,9 @@
  * SMCstylus_NewsletterCoupon – Subscription popup.
  *
  * Opens after the delay unless the visitor subscribed from it, or closed it
- * fewer than repeatDays ago (remembered in this browser).
+ * fewer than repeatDays ago (remembered in this browser). A closing only starts
+ * that pause after closeRetries closings: before, the popup comes back on the
+ * next page, in case it was closed by mistake.
  *
  * @author    Mihai Calin Simion <simion.mihai.calin@gmail.com> | https://smcstylus.com
  * @copyright Copyright (c) 2026 Mihai Calin Simion
@@ -42,8 +44,11 @@ define(['jquery', 'mage/cookies'], function ($) {
         function close() {
             root.removeClass('is-open').prop('hidden', true);
             $(document).off('keydown.smcNlc');
-            if (!read().done) {
-                write({closed: Date.now()});
+            var now = read();
+            if (!now.done) {
+                var closes = (now.closes || 0) + 1;
+                // the pause starts after the last allowed closing; the count starts again once it is over
+                write(closes > (config.closeRetries || 0) ? {closed: Date.now(), closes: 0} : {closes: closes});
             }
             if (lastFocus) {
                 lastFocus.focus();

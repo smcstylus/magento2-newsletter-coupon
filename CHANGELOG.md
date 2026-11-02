@@ -4,6 +4,11 @@ All notable changes to this module are documented in this file.
 
 The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 
+## [1.3.0] - 2026-11-02
+
+- Popup setting "Show Again after Being Closed (times)", 0 to 5, default 3: a popup closed by
+  mistake comes back on the next pages that many times before the days-long pause starts.
+
 ## [1.2.4] - 2026-11-02
 
 - Cart page: the label of the module's cart price rule is shown once, not again right after

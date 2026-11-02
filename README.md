@@ -42,8 +42,9 @@ a special price.
 
 ### 💬 A popup
 Shown after a few seconds, with title, text, button and small print per store view, and an
-optional first-name field. Not in the cart or the checkout; once closed it stays away for a set
-number of days, once used it does not come back.
+optional first-name field. Not in the cart or the checkout; once closed it comes back on the next
+pages a set number of times (3 by default), then stays away for a set number of days; once used it
+does not come back.
 
 </td>
 <td width="33%" valign="top">
@@ -176,7 +177,7 @@ Remove the two lines to turn it off.
 | Code Valid Again when the Order Is Cancelled | No |
 | Email Template / Confirmation Email Template / Sender | Newsletter Coupon: Your Code / Newsletter Coupon: Confirm Your Subscription / General Contact |
 | Show the Popup | Yes |
-| Show after (seconds) / Show Again after Closing (days) | 5 / 7 |
+| Show after (seconds) / Show Again after Closing (days) / Show Again after Being Closed (times) | 5 / 7 / 3 |
 | Ask for the First Name | Yes |
 | Title, Text, Button, Text after Subscribing, Small Print | translated defaults; `{{discount}}` becomes the rule's discount |
 

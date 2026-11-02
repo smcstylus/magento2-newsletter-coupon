@@ -78,6 +78,11 @@
                     <validate>required-entry validate-digits</validate>
                     <comment>After a subscription from the popup it is not shown again in that browser.</comment>
                 </field>
+                <field id="close_retries" translate="label comment" type="text" sortOrder="35" showInDefault="1" showInWebsite="1" showInStore="1" canRestore="1">
+                    <label>Show Again after Being Closed (times)</label>
+                    <validate>required-entry validate-digits validate-digits-range digits-range-0-5</validate>
+                    <comment>0 to 5. A popup closed by mistake comes back on the next pages this many times; after that it waits the days above.</comment>
+                </field>
                 <field id="ask_name" translate="label" type="select" sortOrder="40" showInDefault="1" showInWebsite="1" showInStore="1" canRestore="1">
                     <label>Ask for the First Name (optional field)</label>
                     <source_model>Magento\Config\Model\Config\Source\Yesno</source_model>

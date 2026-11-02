@@ -69,6 +69,7 @@ class Popup extends Template
             'url' => $this->getUrl('smcnewslettercoupon/subscribe/index'),
             'delay' => (int)$this->config->getPopup('delay', $storeId),
             'repeatDays' => (int)$this->config->getPopup('repeat_days', $storeId),
+            'closeRetries' => max(0, min(5, (int)$this->config->getPopup('close_retries', $storeId))),
             'errorText' => (string)__('Something went wrong with the subscription.'),
         ];
     }

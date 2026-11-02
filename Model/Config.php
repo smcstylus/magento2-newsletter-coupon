@@ -89,7 +89,7 @@ class Config
     }
 
     /**
-     * A popup setting: delay, repeat_days, ask_name, title, text, button, success, note.
+     * A popup setting: delay, repeat_days, close_retries, ask_name, title, text, button, success, note.
      */
     public function getPopup(string $field, ?int $storeId = null): string
     {

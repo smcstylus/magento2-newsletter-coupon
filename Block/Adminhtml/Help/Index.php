@@ -83,7 +83,7 @@ class Index extends AbstractHelp
                         (string)__('Codes: enable, the rule, and how long a code is valid: days (0 to 90) and hours; both 0 for a code that does not expire.'),
                         (string)__('Code Valid Again when the Order Is Cancelled: No (default) keeps the code used; Yes frees it until it expires.'),
                         (string)__('Email: the template (Marketing > Email Templates, based on "Newsletter Coupon: Your Code") and the sender.'),
-                        (string)__('Popup: whether it is shown, after how many seconds, how many days it stays away once closed, the optional first-name field, and the texts. {{discount}} becomes the rule\'s discount.'),
+                        (string)__('Popup: whether it is shown, after how many seconds, how many times it comes back on the next pages after being closed (in case it was closed by mistake) and how many days it stays away after that, the optional first-name field, and the texts. {{discount}} becomes the rule\'s discount.'),
                     ]],
                 ],
             ],
