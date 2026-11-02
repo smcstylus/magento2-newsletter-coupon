@@ -4,6 +4,11 @@ All notable changes to this module are documented in this file.
 
 The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 
+## [1.2.3] - 2026-11-02
+
+- Help and README: give the cart price rule a label for every store view, in its language. The cart
+  and the order show it as "Discount (label)"; without one Magento shows the rule's description.
+
 ## [1.2.2] - 2026-10-31
 
 - The popup button now reads "Subscribe to the newsletter" (translated) instead of "Send me the

@@ -69,6 +69,7 @@ class Index extends AbstractHelp
                         (string)__('Actions > Apply: Percent of product price discount, with the percentage.'),
                         (string)__('Actions > "Apply the rule only to cart items matching the following conditions": "Product Has a Catalog Discount is No" (under Price), plus any category conditions, e.g. "Category is not Samples, Accessories".'),
                         (string)__('Discard subsequent rules: Yes, so no other rule adds to the discount.'),
+                        (string)__('Labels: a label for every store view, in its language (for example "Newsletter coupon"). The cart and the order show it as "Discount (label)"; without a label Magento shows the rule\'s description there instead.'),
                     ]],
                     ['type' => 'note', 'text' => (string)__('"Product Has a Catalog Discount" is Yes when the product sells below its regular price: a special price within its dates, a catalog price rule, or a tier price for the quantity in the cart. For configurable and bundle products the products actually bought are checked. Magento accepts one coupon code per cart, so the code never adds to another code.')],
                 ],

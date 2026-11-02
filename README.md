@@ -111,6 +111,8 @@ bin/magento cache:flush
    - Customer groups: all who can buy, *NOT LOGGED IN* included
    - Actions: *Percent of product price discount* and the percentage; *Discard subsequent rules*: Yes
    - Actions conditions: **Product Has a Catalog Discount is No**, plus any categories to leave out
+   - Labels: a label for every store view, in its language (e.g. *Newsletter coupon*): the cart and the
+     order show it as "Discount (label)"; without one Magento shows the rule's description
 2. **Stores → Configuration → SMCstylus → Newsletter Coupon**: **Enabled = Yes** and the rule, per
    website or store view.
 
