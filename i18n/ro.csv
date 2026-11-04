@@ -180,3 +180,8 @@ SMCstylus Modules,Module SMCstylus
 "Show Again after Being Closed (times)","Afișează din nou după închidere (de câte ori)"
 "0 to 5. A popup closed by mistake comes back on the next pages this many times; after that it waits the days above.","Între 0 și 5. Un popup închis din greșeală revine pe paginile următoare de atâtea ori; după aceea așteaptă zilele de mai sus."
 "Popup: whether it is shown, after how many seconds, how many times it comes back on the next pages after being closed (in case it was closed by mistake) and how many days it stays away after that, the optional first-name field, and the texts. {{discount}} becomes the rule's discount.","Popup: dacă se afișează, după câte secunde, de câte ori revine pe paginile următoare după ce a fost închis (dacă a fost închis din greșeală) și câte zile lipsește după aceea, câmpul opțional pentru prenume și textele. {{discount}} devine reducerea regulii."
+free delivery,livrare gratuită
+Your free delivery code,Codul dumneavoastră de livrare gratuită
+Here is your code for free delivery on your first order:,Iată codul dumneavoastră pentru livrare gratuită la prima comandă:
+Here is your code for free delivery on your next order:,Iată codul dumneavoastră pentru livrare gratuită la următoarea comandă:
+"Enter the code in the cart or at checkout. It is for one order, with this email address.","Introduceți codul în coș sau la finalizarea comenzii. Este valabil pentru o singură comandă, cu această adresă de email."

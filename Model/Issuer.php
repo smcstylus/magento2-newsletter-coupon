@@ -244,6 +244,8 @@ class Issuer
     {
         $storeId = (int)$code->getData('store_id');
         $expires = (string)$code->getData('expires_at');
+        $first = (bool)$code->getData('first_order_only');
+        $free = $this->discount->isFreeDelivery((int)$code->getData('rule_id'));
         $this->inlineTranslation->suspend();
         try {
             $this->transportBuilder
@@ -255,7 +257,13 @@ class Issuer
                     'discount' => $this->discount->label((int)$code->getData('rule_id'), $storeId),
                     'expires' => $expires !== '' ? $this->formatDate($expires, $storeId) : '',
                     'subscribed' => $code->getData('source') === Code::SOURCE_SUBSCRIPTION ? '1' : '',
-                    'first_order' => $code->getData('first_order_only') ? '1' : '',
+                    'first_order' => $first ? '1' : '',
+                    'free_delivery' => $free ? '1' : '',
+                    // one flag per opening sentence: Magento's email {{if}} cannot be nested
+                    'intro_free_first' => $free && $first ? '1' : '',
+                    'intro_free_next' => $free && !$first ? '1' : '',
+                    'intro_discount_first' => !$free && $first ? '1' : '',
+                    'intro_discount_next' => !$free && !$first ? '1' : '',
                     'store' => $this->storeManager->getStore($storeId),
                 ])
                 ->setFromByScope($this->config->getEmailIdentity($storeId), $storeId)

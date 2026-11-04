@@ -43,12 +43,9 @@ class Rules implements OptionSourceInterface
         $options = [['value' => '', 'label' => __('-- Choose a rule --')]];
         foreach ($rules as $rule) {
             $amount = rtrim(rtrim(number_format((float)$rule->getDiscountAmount(), 2, '.', ''), '0'), '.');
-            $label = sprintf(
-                '%s (%s%s)',
-                $rule->getName(),
-                $amount,
-                $rule->getSimpleAction() === Rule::BY_PERCENT_ACTION ? '%' : ''
-            );
+            $label = (float)$rule->getDiscountAmount() <= 0 && (int)$rule->getSimpleFreeShipping() > 0
+                ? sprintf('%s (%s)', $rule->getName(), __('free delivery'))
+                : sprintf('%s (%s%s)', $rule->getName(), $amount, $rule->getSimpleAction() === Rule::BY_PERCENT_ACTION ? '%' : '');
             $options[] = [
                 'value' => $rule->getId(),
                 'label' => $rule->getIsActive() ? $label : (string)__('%1 - inactive', $label),

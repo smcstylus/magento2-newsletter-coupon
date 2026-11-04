@@ -180,3 +180,8 @@ SMCstylus Modules,SMCstylus Modules
 "Show Again after Being Closed (times)","Show Again after Being Closed (times)"
 "0 to 5. A popup closed by mistake comes back on the next pages this many times; after that it waits the days above.","0 to 5. A popup closed by mistake comes back on the next pages this many times; after that it waits the days above."
 "Popup: whether it is shown, after how many seconds, how many times it comes back on the next pages after being closed (in case it was closed by mistake) and how many days it stays away after that, the optional first-name field, and the texts. {{discount}} becomes the rule's discount.","Popup: whether it is shown, after how many seconds, how many times it comes back on the next pages after being closed (in case it was closed by mistake) and how many days it stays away after that, the optional first-name field, and the texts. {{discount}} becomes the rule's discount."
+free delivery,free delivery
+Your free delivery code,Your free delivery code
+Here is your code for free delivery on your first order:,Here is your code for free delivery on your first order:
+Here is your code for free delivery on your next order:,Here is your code for free delivery on your next order:
+"Enter the code in the cart or at checkout. It is for one order, with this email address.","Enter the code in the cart or at checkout. It is for one order, with this email address."

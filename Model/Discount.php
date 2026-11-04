@@ -46,6 +46,9 @@ class Discount
         if (!$rule->getId()) {
             return '';
         }
+        if ($this->isFreeDelivery($ruleId)) {
+            return (string)__('free delivery');
+        }
         $amount = (float)$rule->getDiscountAmount();
         if ($rule->getSimpleAction() === Rule::BY_PERCENT_ACTION) {
             return rtrim(rtrim(number_format($amount, 2, '.', ''), '0'), '.') . '%';
@@ -58,6 +61,16 @@ class Discount
      * Whether codes can be generated for the rule on a website: it exists, is active,
      * applies to the website and allows auto generation.
      */
+    /**
+     * A rule that gives no discount, only free shipping (for example "Free Delivery" codes sent one by one).
+     */
+    public function isFreeDelivery(int $ruleId): bool
+    {
+        $rule = $this->rule($ruleId);
+
+        return $rule->getId() && (float)$rule->getDiscountAmount() <= 0 && (int)$rule->getSimpleFreeShipping() > 0;
+    }
+
     public function canGenerate(int $ruleId, int $websiteId): bool
     {
         $rule = $this->rule($ruleId);

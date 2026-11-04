@@ -4,6 +4,16 @@ All notable changes to this module are documented in this file.
 
 The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 
+## [1.4.0] - 2026-11-04
+
+### Added
+
+- Free delivery codes: a cart price rule that gives no discount but free shipping (for example a "Free Delivery" rule with auto-generated codes) is named "free delivery" in the rule list of Send a code, and its email says so: subject "Your free delivery code", "Here is your code for free delivery on your next order" (or first order), without the line about products that are not already discounted. Texts in en/ro/fr/de/it.
+
+### Changed
+
+- The opening sentence of the code email comes from four flags (`intro_free_first`, `intro_free_next`, `intro_discount_first`, `intro_discount_next`), because Magento email templates cannot nest `{{if}}`. Customised copies of the template keep working with the old `first_order` variable.
+
 ## [1.3.1] - 2026-11-04
 
 ### Fixed

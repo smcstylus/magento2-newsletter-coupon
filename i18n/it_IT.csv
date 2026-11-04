@@ -180,3 +180,8 @@ SMCstylus Modules,Moduli SMCstylus
 "Show Again after Being Closed (times)","Mostra di nuovo dopo la chiusura (volte)"
 "0 to 5. A popup closed by mistake comes back on the next pages this many times; after that it waits the days above.","Da 0 a 5. Un popup chiuso per errore ricompare nelle pagine successive questo numero di volte; dopo attende i giorni indicati sopra."
 "Popup: whether it is shown, after how many seconds, how many times it comes back on the next pages after being closed (in case it was closed by mistake) and how many days it stays away after that, the optional first-name field, and the texts. {{discount}} becomes the rule's discount.","Popup: se viene mostrato, dopo quanti secondi, quante volte ricompare nelle pagine successive dopo essere stato chiuso (se chiuso per errore) e per quanti giorni resta assente dopo, il campo facoltativo del nome e i testi. {{discount}} diventa lo sconto della regola."
+free delivery,consegna gratuita
+Your free delivery code,Il tuo codice per la consegna gratuita
+Here is your code for free delivery on your first order:,Ecco il tuo codice per la consegna gratuita sul tuo primo ordine:
+Here is your code for free delivery on your next order:,Ecco il tuo codice per la consegna gratuita sul tuo prossimo ordine:
+"Enter the code in the cart or at checkout. It is for one order, with this email address.","Inserisci il codice nel carrello o al checkout. Vale per un solo ordine, con questo indirizzo e-mail."

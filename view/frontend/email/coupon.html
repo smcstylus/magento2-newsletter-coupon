@@ -8,11 +8,16 @@
  * @link      https://github.com/smcstylus/magento2-newsletter-coupon
  */
 -->
-<!--@subject {{trans "Your %discount discount code" discount=$discount}} @-->
+<!--@subject {{if free_delivery}}{{trans "Your free delivery code"}}{{else}}{{trans "Your %discount discount code" discount=$discount}}{{/if}} @-->
 <!--@vars {
 "var name":"First name",
 "var code":"Discount code",
 "var discount":"Discount, e.g. 10%",
+"var free_delivery":"Free delivery code (no discount)",
+"var intro_free_first":"Free delivery, first order only",
+"var intro_free_next":"Free delivery, any order",
+"var intro_discount_first":"Discount, first order only",
+"var intro_discount_next":"Discount, any order",
 "var expires":"Expiry date, empty when the code does not expire",
 "var subscribed":"1 when the code came with a newsletter subscription, empty when sent from the admin",
 "var first_order":"1 when the code is for a first order only",
@@ -31,11 +36,18 @@
             {{depend subscribed}}
             <p>{{trans "Thank you for subscribing to the %store_name newsletter." store_name=$store.frontend_name}}</p>
             {{/depend}}
-            {{if first_order}}
+            {{depend intro_free_first}}
+            <p>{{trans "Here is your code for free delivery on your first order:"}}</p>
+            {{/depend}}
+            {{depend intro_free_next}}
+            <p>{{trans "Here is your code for free delivery on your next order:"}}</p>
+            {{/depend}}
+            {{depend intro_discount_first}}
             <p>{{trans "Here is your code for %discount off your first order:" discount=$discount}}</p>
-            {{else}}
+            {{/depend}}
+            {{depend intro_discount_next}}
             <p>{{trans "Here is your code for %discount off your next order:" discount=$discount}}</p>
-            {{/if}}
+            {{/depend}}
         </td>
     </tr>
     <tr>
@@ -45,7 +57,11 @@
     </tr>
     <tr>
         <td>
+            {{if free_delivery}}
+            <p>{{trans "Enter the code in the cart or at checkout. It is for one order, with this email address."}}</p>
+            {{else}}
             <p>{{trans "Enter the code in the cart or at checkout. It is for one order, with this email address, and applies to the products that are not already discounted."}}</p>
+            {{/if}}
             {{depend expires}}
             <p><strong>{{trans "Valid until %expires." expires=$expires}}</strong></p>
             {{/depend}}
