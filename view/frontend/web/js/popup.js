@@ -50,9 +50,15 @@ define(['jquery', 'mage/cookies'], function ($) {
                 // the pause starts after the last allowed closing; the count starts again once it is over
                 write(closes > (config.closeRetries || 0) ? {closed: Date.now(), closes: 0} : {closes: closes});
             }
-            if (lastFocus) {
+            // back to where the visitor was, only if that element is still on the page
+            if (lastFocus && document.body.contains(lastFocus)) {
                 lastFocus.focus();
             }
+            lastFocus = null;
+        }
+
+        function isOpen() {
+            return document.body.contains(element) && root.hasClass('is-open') && !root.prop('hidden');
         }
 
         function open() {
@@ -60,9 +66,15 @@ define(['jquery', 'mage/cookies'], function ($) {
             root.prop('hidden', false).addClass('is-open');
             // the dialog, not a field: on phones a focused field opens the keyboard at once
             root.find('.smc-nlc__panel').trigger('focus');
-            $(document).on('keydown.smcNlc', function (event) {
-                if (event.key === 'Escape') {
+            // Esc closes this popup only while it is open (never steals focus from other dialogs)
+            $(document).off('keydown.smcNlc').on('keydown.smcNlc', function (event) {
+                if (event.key !== 'Escape') {
+                    return;
+                }
+                if (isOpen()) {
                     close();
+                } else {
+                    $(document).off('keydown.smcNlc');
                 }
             });
         }

@@ -4,6 +4,12 @@ All notable changes to this module are documented in this file.
 
 The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 
+## [1.3.1] - 2026-11-04
+
+### Fixed
+
+- Esc closes the popup only while it is open. When the popup had left the page without being closed (for example removed by another script), Esc still ran its close and moved the focus away from what the visitor was using, such as another dialog.
+
 ## [1.3.0] - 2026-11-02
 
 - Popup setting "Show Again after Being Closed (times)", 0 to 5, default 3: a popup closed by
