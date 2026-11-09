@@ -149,7 +149,9 @@ class Issuer
             }
         }
         $customerId = (int)$subscriber->getCustomerId();
-        if ($this->resource->hasOrders($email, $customerId)) {
+        // someone who ordered before gets a code only when the store allows it, valid on any next order
+        $ordered = $this->resource->hasOrders($email, $customerId);
+        if ($ordered && !$this->config->isForPastBuyers($storeId)) {
             return;
         }
         // the name typed with the request, else the customer account's
@@ -160,7 +162,7 @@ class Issuer
             'name' => $name !== '' ? $name : null,
             'store_id' => $storeId,
             'source' => Code::SOURCE_SUBSCRIPTION,
-            'first_order_only' => 1,
+            'first_order_only' => $ordered ? 0 : 1,
         ]);
         if ($status === Subscriber::STATUS_NOT_ACTIVE) {
             $this->resource->save($code);

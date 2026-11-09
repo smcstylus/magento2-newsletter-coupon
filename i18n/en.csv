@@ -45,7 +45,6 @@ Note,Note
 CSV,CSV
 Generate and Send,Generate and Send
 Send a Discount Code,Send a Discount Code
-The code is generated from the rule and emailed at once. It works only with this email address and only once. The person is not subscribed to the newsletter.,The code is generated from the rule and emailed at once. It works only with this email address and only once. The person is not subscribed to the newsletter.
 "The language of the email, and the store the code is for.","The language of the email, and the store the code is for."
 Discount (Cart Price Rule),Discount (Cart Price Rule)
 Valid for (days),Valid for (days)
@@ -74,14 +73,13 @@ An address already subscribed gets no email at all.,An address already subscribe
 The link opens a page with a button: mail scanners that open links do not subscribe anyone.,The link opens a page with a button: mail scanners that open links do not subscribe anyone.
 "A new account with the newsletter box ticked is subscribed as Magento does it, and gets the code at once.","A new account with the newsletter box ticked is subscribed as Magento does it, and gets the code at once."
 "Nothing for existing subscribers, nor for anyone who unsubscribes and subscribes again.","Nothing for existing subscribers, nor for anyone who unsubscribes and subscribes again."
-"Nothing for an address, or a customer account, that already has an order (cancelled orders do not count).","Nothing for an address, or a customer account, that already has an order (cancelled orders do not count)."
 "One code per address in its life. Addresses are compared without case, +tags and, for Gmail, dots: jane.doe+shop@gmail.com is janedoe@gmail.com.","One code per address in its life. Addresses are compared without case, +tags and, for Gmail, dots: jane.doe+shop@gmail.com is janedoe@gmail.com."
 4. Using the code,4. Using the code
 "The customer enters the code in the cart or at checkout. It is refused, with the reason, when it was used already, when it has expired, when the order's email is not the one the code was sent to, or, for a first-order code, when the address already has an order. A guest's cart has no email yet: those two checks run again when the order is placed, and the order is stopped with the reason until the code is removed.","The customer enters the code in the cart or at checkout. It is refused, with the reason, when it was used already, when it has expired, when the order's email is not the one the code was sent to, or, for a first-order code, when the address already has an order. A guest's cart has no email yet: those two checks run again when the order is placed, and the order is stopped with the reason until the code is removed."
 "When no product in the cart qualifies (all discounted, or outside the rule's categories) the customer reads that the code applies only to eligible products that are not already discounted.","When no product in the cart qualifies (all discounted, or outside the rule's categories) the customer reads that the code applies only to eligible products that are not already discounted."
 "Magento itself frees a coupon when its order is cancelled. The module keeps its own record, so a used code stays used unless ""Code Valid Again when the Order Is Cancelled"" is Yes.","Magento itself frees a coupon when its order is cancelled. The module keeps its own record, so a used code stays used unless ""Code Valid Again when the Order Is Cancelled"" is Yes."
 5. Sending a code by hand,5. Sending a code by hand
-"SMCstylus Tools > Newsletter Coupon > Send a Code: an address, an optional name, the store view (the email's language), the rule, the validity, whether it is for a first order only, and a note for yourself. The code is generated and emailed at once, and works only with that address. The person is not subscribed to the newsletter.","SMCstylus Tools > Newsletter Coupon > Send a Code: an address, an optional name, the store view (the email's language), the rule, the validity, whether it is for a first order only, and a note for yourself. The code is generated and emailed at once, and works only with that address. The person is not subscribed to the newsletter."
+"SMCstylus Tools > Newsletter Coupon > Send a Code: an address, an optional name, the store view (the email's language), the rule, the validity, whether it is for a first order only, and a note for yourself. The code is generated and emailed at once, and works only with that address.","SMCstylus Tools > Newsletter Coupon > Send a Code: an address, an optional name, the store view (the email's language), the rule, the validity, whether it is for a first order only, and a note for yourself. The code is generated and emailed at once, and works only with that address."
 6. The list of codes,6. The list of codes
 "SMCstylus Tools > Newsletter Coupon > Codes lists every code: name, email, code, store view, source, whether the email left, expiry, when it was used and on which order. Filter and export to CSV. A subscription waiting for confirmation shows without a code.","SMCstylus Tools > Newsletter Coupon > Codes lists every code: name, email, code, store view, source, whether the email left, expiry, when it was used and on which order. Filter and export to CSV. A subscription waiting for confirmation shows without a code."
 The list holds names and email addresses: give the role only to people who may see customer data.,The list holds names and email addresses: give the role only to people who may see customer data.
@@ -177,11 +175,29 @@ About Page,About Page
 Configuration,Configuration
 Help,Help
 SMCstylus Modules,SMCstylus Modules
-"Show Again after Being Closed (times)","Show Again after Being Closed (times)"
-"0 to 5. A popup closed by mistake comes back on the next pages this many times; after that it waits the days above.","0 to 5. A popup closed by mistake comes back on the next pages this many times; after that it waits the days above."
+Show Again after Being Closed (times),Show Again after Being Closed (times)
+0 to 5. A popup closed by mistake comes back on the next pages this many times; after that it waits the days above.,0 to 5. A popup closed by mistake comes back on the next pages this many times; after that it waits the days above.
 "Popup: whether it is shown, after how many seconds, how many times it comes back on the next pages after being closed (in case it was closed by mistake) and how many days it stays away after that, the optional first-name field, and the texts. {{discount}} becomes the rule's discount.","Popup: whether it is shown, after how many seconds, how many times it comes back on the next pages after being closed (in case it was closed by mistake) and how many days it stays away after that, the optional first-name field, and the texts. {{discount}} becomes the rule's discount."
 free delivery,free delivery
 Your free delivery code,Your free delivery code
 Here is your code for free delivery on your first order:,Here is your code for free delivery on your first order:
 Here is your code for free delivery on your next order:,Here is your code for free delivery on your next order:
 "Enter the code in the cart or at checkout. It is for one order, with this email address.","Enter the code in the cart or at checkout. It is for one order, with this email address."
+Also Customers Who Ordered Before,Also Customers Who Ordered Before
+"No: a code only for addresses and accounts without orders, valid on the first order. Yes: someone who ordered before also gets a code when subscribing for the first time, valid on their next order. Subscribing again after unsubscribing still gives nothing.","No: a code only for addresses and accounts without orders, valid on the first order. Yes: someone who ordered before also gets a code when subscribing for the first time, valid on their next order. Subscribing again after unsubscribing still gives nothing."
+"Nothing for an address, or a customer account, that already has an order (cancelled orders do not count), unless Also Customers Who Ordered Before is Yes: then the code is valid on the next order.","Nothing for an address, or a customer account, that already has an order (cancelled orders do not count), unless Also Customers Who Ordered Before is Yes: then the code is valid on the next order."
+The code is generated from the chosen rule and emailed at once. It works only with this email address and only once.,The code is generated from the chosen rule and emailed at once. It works only with this email address and only once.
+"A code for free delivery: the order ships for free, the products keep their price.","A code for free delivery: the order ships for free, the products keep their price."
+A code for %1 off the products the rule applies to.,A code for %1 off the products the rule applies to.
+The rule is inactive: the code will be refused until it is active again.,The rule is inactive: the code will be refused until it is active again.
+Why Not,Why Not
+The email could not be sent.,The email could not be sent.
+Waiting for the confirmation link to be clicked.,Waiting for the confirmation link to be clicked.
+Had ordered before: no code then.,Had ordered before: no code then.
+"Subscribed before, or codes are off for this store view.","Subscribed before, or codes are off for this store view."
+Action,Action
+Send a code,Send a code
+Asked on #%1,Asked on #%1
+A code was sent in #%1.,A code was sent in #%1.
+Sent by hand · subscribed,Sent by hand · subscribed
+Sent by hand · unsubscribed,Sent by hand · unsubscribed

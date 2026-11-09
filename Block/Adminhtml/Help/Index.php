@@ -102,7 +102,7 @@ class Index extends AbstractHelp
                     ]],
                     ['type' => 'ul', 'items' => [
                         (string)__('Nothing for existing subscribers, nor for anyone who unsubscribes and subscribes again.'),
-                        (string)__('Nothing for an address, or a customer account, that already has an order (cancelled orders do not count).'),
+                        (string)__('Nothing for an address, or a customer account, that already has an order (cancelled orders do not count), unless Also Customers Who Ordered Before is Yes: then the code is valid on the next order.'),
                         (string)__('One code per address in its life. Addresses are compared without case, +tags and, for Gmail, dots: jane.doe+shop@gmail.com is janedoe@gmail.com.'),
                     ]],
                 ],
@@ -120,7 +120,7 @@ class Index extends AbstractHelp
                 'id' => 'manual',
                 'title' => (string)__('5. Sending a code by hand'),
                 'blocks' => [
-                    ['type' => 'p', 'text' => (string)__('SMCstylus Tools > Newsletter Coupon > Send a Code: an address, an optional name, the store view (the email\'s language), the rule, the validity, whether it is for a first order only, and a note for yourself. The code is generated and emailed at once, and works only with that address. The person is not subscribed to the newsletter.')],
+                    ['type' => 'p', 'text' => (string)__('SMCstylus Tools > Newsletter Coupon > Send a Code: an address, an optional name, the store view (the email\'s language), the rule, the validity, whether it is for a first order only, and a note for yourself. The code is generated and emailed at once, and works only with that address.')],
                 ],
             ],
             [

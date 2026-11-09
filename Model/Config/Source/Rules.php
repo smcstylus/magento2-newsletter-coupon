@@ -30,6 +30,31 @@ class Rules implements OptionSourceInterface
     }
 
     /**
+     * What a code of each rule gives, for the note under the rule on Send a Code.
+     *
+     * @return array<string, string> rule id => text
+     */
+    public function describe(): array
+    {
+        $out = [];
+        foreach ($this->collectionFactory->create()->addFieldToFilter(
+            ['coupon_type', 'use_auto_generation'],
+            [['eq' => Rule::COUPON_TYPE_AUTO], ['eq' => 1]]
+        ) as $rule) {
+            $amount = rtrim(rtrim(number_format((float)$rule->getDiscountAmount(), 2, '.', ''), '0'), '.');
+            $text = (float)$rule->getDiscountAmount() <= 0 && (int)$rule->getSimpleFreeShipping() > 0
+                ? (string)__('A code for free delivery: the order ships for free, the products keep their price.')
+                : (string)__('A code for %1 off the products the rule applies to.', $amount . ($rule->getSimpleAction() === Rule::BY_PERCENT_ACTION ? '%' : ''));
+            if (!$rule->getIsActive()) {
+                $text .= ' ' . __('The rule is inactive: the code will be refused until it is active again.');
+            }
+            $out[(string)$rule->getId()] = $text;
+        }
+
+        return $out;
+    }
+
+    /**
      * @inheritdoc
      */
     public function toOptionArray(): array

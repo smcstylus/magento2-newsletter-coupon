@@ -71,7 +71,11 @@ class Guard
         if (Code::emailKey($email) !== (string)$code->getData('email_key')) {
             return __('This code was sent to another email address. Use it with the address it was sent to.');
         }
-        if ($code->getData('first_order_only') && $this->resource->hasOrders($email, (int)$quote->getCustomerId())) {
+        // first order: no order placed before the code was issued; an order placed since, without the code, does not
+        // take the code away (otherwise it could never be used)
+        if ($code->getData('first_order_only')
+            && $this->resource->hasOrders($email, (int)$quote->getCustomerId(), (string)$code->getData('issued_at'))
+        ) {
             return __('This code is for a first order only.');
         }
 

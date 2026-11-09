@@ -66,6 +66,53 @@ class Form extends Generic
     /**
      * @inheritdoc
      */
+    /**
+     * The note under the rule follows the dropdown. The renderer comes from the object manager so the constructor,
+     * compiled on live, stays as it is.
+     */
+    private function ruleNoteScript(): string
+    {
+        $notes = (string)json_encode($this->rules->describe(), JSON_HEX_TAG | JSON_HEX_AMP | JSON_UNESCAPED_UNICODE);
+        $js = 'require(["domReady!"],function(){var d=' . $notes . ',s=document.getElementById("rule_id"),'
+            . 'n=document.getElementById("smc-nlc-rule-note");if(!s||!n){return;}'
+            . 'var u=function(){n.textContent=d[s.value]||"";};s.addEventListener("change",u);u();});';
+
+        return \Magento\Framework\App\ObjectManager::getInstance()
+            ->get(\Magento\Framework\View\Helper\SecureHtmlRenderer::class)->renderTag('script', [], $js, false);
+    }
+
+    /**
+     * "Send a code" from the codes list: the address, the name and the store of the person, first order No.
+     *
+     * @return array<string, mixed>
+     */
+    private function fromRequest(): array
+    {
+        $id = (int)$this->getRequest()->getParam('code_id');
+        if ($id <= 0) {
+            return [];
+        }
+        $om = \Magento\Framework\App\ObjectManager::getInstance();
+        $resource = $om->get(\SMCstylus\NewsletterCoupon\Model\ResourceModel\Code::class);
+        $db = $resource->getConnection();
+        $row = $db->fetchRow($db->select()->from($resource->getMainTable(), ['email', 'name', 'store_id'])->where('code_id = ?', $id));
+        if (!$row) {
+            return [];
+        }
+        // the store of the customer account, when there is one; else the store the request came from
+        $account = $db->fetchRow($db->select()->from($resource->getTable('customer_entity'), ['store_id', 'firstname', 'lastname'])
+            ->where('email = ?', $row['email'])->order('entity_id DESC')->limit(1));
+        $name = (string)$row['name'] ?: trim((string)($account['firstname'] ?? '') . ' ' . (string)($account['lastname'] ?? ''));
+
+        return [
+            'email' => $row['email'],
+            'name' => $name,
+            'store_id' => (int)($account['store_id'] ?? 0) ?: (int)$row['store_id'],
+            'first_order_only' => 0,
+            'note' => (string)__('Asked on #%1', $id),
+        ];
+    }
+
     protected function _prepareForm()
     {
         $previous = (array)$this->_backendSession->getData(SendPost::FORM_DATA, true);
@@ -76,7 +123,7 @@ class Form extends Generic
 
         $fieldset = $form->addFieldset('send_fieldset', [
             'legend' => __('Code'),
-            'comment' => __('The code is generated from the rule and emailed at once. It works only with this email address and only once. The person is not subscribed to the newsletter.'),
+            'comment' => __('The code is generated from the chosen rule and emailed at once. It works only with this email address and only once.'),
         ]);
         $fieldset->addField('email', 'text', [
             'name' => 'email',
@@ -97,6 +144,9 @@ class Form extends Generic
             'label' => __('Discount (Cart Price Rule)'),
             'required' => true,
             'values' => $this->rules->toOptionArray(),
+            'note' => '<span id="smc-nlc-rule-note"></span>',
+            // what the chosen rule gives, swapped when another rule is chosen
+            'after_element_html' => $this->ruleNoteScript(),
         ]);
         $fieldset->addField('validity_days', 'text', [
             'name' => 'validity_days',
@@ -124,7 +174,7 @@ class Form extends Generic
             'note' => __('For the admin only, e.g. who the code is for.'),
         ]);
 
-        $form->setValues($previous + [
+        $form->setValues($previous + $this->fromRequest() + [
             'rule_id' => $this->config->getRuleId(),
             'validity_days' => 30,
             'validity_hours' => 0,

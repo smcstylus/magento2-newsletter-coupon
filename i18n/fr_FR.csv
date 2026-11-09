@@ -45,7 +45,6 @@ Note,Note
 CSV,CSV
 Generate and Send,Générer et envoyer
 Send a Discount Code,Envoyer un code de réduction
-The code is generated from the rule and emailed at once. It works only with this email address and only once. The person is not subscribed to the newsletter.,Le code est généré à partir de la règle et envoyé immédiatement par e-mail. Il ne fonctionne qu'avec cette adresse e-mail et une seule fois. La personne n'est pas inscrite à la newsletter.
 "The language of the email, and the store the code is for.",La langue de l'e-mail et la boutique pour laquelle le code est valable.
 Discount (Cart Price Rule),Remise (règle de prix du panier)
 Valid for (days),Valable pendant (jours)
@@ -74,14 +73,13 @@ An address already subscribed gets no email at all.,Une adresse déjà abonnée 
 The link opens a page with a button: mail scanners that open links do not subscribe anyone.,Le lien ouvre une page avec un bouton : les antivirus ou scanners de messagerie qui ouvrent les liens n'abonnent personne.
 "A new account with the newsletter box ticked is subscribed as Magento does it, and gets the code at once.",Un nouveau compte dont la case newsletter est cochée est abonné comme le fait Magento et reçoit le code immédiatement.
 "Nothing for existing subscribers, nor for anyone who unsubscribes and subscribes again.","Rien pour les abonnés existants, ni pour toute personne qui se désabonne puis se réinscrit."
-"Nothing for an address, or a customer account, that already has an order (cancelled orders do not count).","Rien pour une adresse, ou un compte client, qui a déjà une commande (les commandes annulées ne comptent pas)."
 "One code per address in its life. Addresses are compared without case, +tags and, for Gmail, dots: jane.doe+shop@gmail.com is janedoe@gmail.com.","Un code par adresse pour toute sa durée de vie. Les adresses sont comparées sans tenir compte de la casse, des +tags et, pour Gmail, des points : jane.doe+shop@gmail.com est janedoe@gmail.com."
 4. Using the code,4. Utiliser le code
 "The customer enters the code in the cart or at checkout. It is refused, with the reason, when it was used already, when it has expired, when the order's email is not the one the code was sent to, or, for a first-order code, when the address already has an order. A guest's cart has no email yet: those two checks run again when the order is placed, and the order is stopped with the reason until the code is removed.","Le client saisit le code dans le panier ou lors du paiement. Il est refusé, avec le motif, s'il a déjà été utilisé, s'il a expiré, si l'e-mail de la commande n'est pas celui auquel le code a été envoyé, ou, pour un code de première commande, si l'adresse a déjà une commande. Le panier d'un invité n'a pas encore d'e-mail : ces deux contrôles sont refaits lors de la validation de la commande, et la commande est bloquée avec le motif jusqu'à ce que le code soit retiré."
 "When no product in the cart qualifies (all discounted, or outside the rule's categories) the customer reads that the code applies only to eligible products that are not already discounted.","Quand aucun produit du panier n'est éligible (tous remisés, ou hors des catégories de la règle), le client lit que le code s'applique uniquement aux produits éligibles qui ne sont pas déjà remisés."
 "Magento itself frees a coupon when its order is cancelled. The module keeps its own record, so a used code stays used unless ""Code Valid Again when the Order Is Cancelled"" is Yes.","Magento libère lui-même un coupon quand sa commande est annulée. Le module garde son propre enregistrement : un code utilisé reste donc utilisé, sauf si « Code de nouveau valable quand la commande est annulée » est sur Oui."
 5. Sending a code by hand,5. Envoyer un code manuellement
-"SMCstylus Tools > Newsletter Coupon > Send a Code: an address, an optional name, the store view (the email's language), the rule, the validity, whether it is for a first order only, and a note for yourself. The code is generated and emailed at once, and works only with that address. The person is not subscribed to the newsletter.","SMCstylus Tools > Newsletter Coupon > Envoyer un code : une adresse, un nom facultatif, la vue boutique (la langue de l'e-mail), la règle, la validité, s'il est réservé à une première commande, et une note pour vous. Le code est généré et envoyé immédiatement par e-mail, et ne fonctionne qu'avec cette adresse. La personne n'est pas inscrite à la newsletter."
+"SMCstylus Tools > Newsletter Coupon > Send a Code: an address, an optional name, the store view (the email's language), the rule, the validity, whether it is for a first order only, and a note for yourself. The code is generated and emailed at once, and works only with that address.","SMCstylus Tools > Newsletter Coupon > Envoyer un code : une adresse, un nom facultatif, la vue boutique (la langue de l'e-mail), la règle, la validité, s'il est réservé à une première commande, et une note pour vous. Le code est généré et envoyé immédiatement par e-mail, et ne fonctionne qu'avec cette adresse."
 6. The list of codes,6. La liste des codes
 "SMCstylus Tools > Newsletter Coupon > Codes lists every code: name, email, code, store view, source, whether the email left, expiry, when it was used and on which order. Filter and export to CSV. A subscription waiting for confirmation shows without a code.","SMCstylus Tools > Newsletter Coupon > Codes liste chaque code : nom, e-mail, code, vue boutique, source, si l'e-mail est parti, expiration, quand il a été utilisé et sur quelle commande. Filtrez et exportez en CSV. Une inscription en attente de confirmation s'affiche sans code."
 The list holds names and email addresses: give the role only to people who may see customer data.,La liste contient des noms et des adresses e-mail : ne donnez ce rôle qu'aux personnes autorisées à voir les données clients.
@@ -177,11 +175,29 @@ About Page,Page À propos
 Configuration,Configuration
 Help,Aide
 SMCstylus Modules,Modules SMCstylus
-"Show Again after Being Closed (times)","Réafficher après fermeture (nombre de fois)"
-"0 to 5. A popup closed by mistake comes back on the next pages this many times; after that it waits the days above.","De 0 à 5. Un popup fermé par erreur revient sur les pages suivantes ce nombre de fois ; ensuite il attend les jours ci-dessus."
+Show Again after Being Closed (times),Réafficher après fermeture (nombre de fois)
+0 to 5. A popup closed by mistake comes back on the next pages this many times; after that it waits the days above.,De 0 à 5. Un popup fermé par erreur revient sur les pages suivantes ce nombre de fois ; ensuite il attend les jours ci-dessus.
 "Popup: whether it is shown, after how many seconds, how many times it comes back on the next pages after being closed (in case it was closed by mistake) and how many days it stays away after that, the optional first-name field, and the texts. {{discount}} becomes the rule's discount.","Popup : s'il est affiché, après combien de secondes, combien de fois il revient sur les pages suivantes après avoir été fermé (s'il a été fermé par erreur) et combien de jours il reste absent ensuite, le champ facultatif du prénom et les textes. {{discount}} devient la remise de la règle."
 free delivery,livraison gratuite
 Your free delivery code,Votre code de livraison gratuite
 Here is your code for free delivery on your first order:,Voici votre code de livraison gratuite pour votre première commande :
 Here is your code for free delivery on your next order:,Voici votre code de livraison gratuite pour votre prochaine commande :
 "Enter the code in the cart or at checkout. It is for one order, with this email address.","Saisissez le code dans le panier ou lors de la commande. Il est valable pour une seule commande, avec cette adresse e-mail."
+Also Customers Who Ordered Before,Aussi aux clients ayant déjà commandé
+"No: a code only for addresses and accounts without orders, valid on the first order. Yes: someone who ordered before also gets a code when subscribing for the first time, valid on their next order. Subscribing again after unsubscribing still gives nothing.","Non : un code seulement pour les adresses et comptes sans commande, valable sur la première commande. Oui : une personne ayant déjà commandé reçoit aussi un code à sa première inscription, valable sur sa prochaine commande. Se réinscrire après une désinscription ne donne toujours rien."
+"Nothing for an address, or a customer account, that already has an order (cancelled orders do not count), unless Also Customers Who Ordered Before is Yes: then the code is valid on the next order.","Rien pour une adresse ou un compte qui a déjà une commande (les commandes annulées ne comptent pas), sauf si « Aussi aux clients ayant déjà commandé » est sur Oui : le code est alors valable sur la prochaine commande."
+The code is generated from the chosen rule and emailed at once. It works only with this email address and only once.,Le code est généré à partir de la règle choisie et envoyé aussitôt par e-mail. Il ne fonctionne qu'avec cette adresse e-mail et une seule fois.
+"A code for free delivery: the order ships for free, the products keep their price.","Un code de livraison gratuite : la commande est livrée gratuitement, les produits gardent leur prix."
+A code for %1 off the products the rule applies to.,Un code de %1 de réduction sur les produits concernés par la règle.
+The rule is inactive: the code will be refused until it is active again.,La règle est inactive : le code sera refusé tant qu'elle ne sera pas réactivée.
+Why Not,Pourquoi pas
+The email could not be sent.,L'e-mail n'a pas pu être envoyé.
+Waiting for the confirmation link to be clicked.,En attente du clic sur le lien de confirmation.
+Had ordered before: no code then.,Avait déjà commandé : pas de code à ce moment-là.
+"Subscribed before, or codes are off for this store view.","Déjà inscrit auparavant, ou les codes sont désactivés pour cette vue magasin."
+Action,Action
+Send a code,Envoyer un code
+Asked on #%1,Demandé au n° %1
+A code was sent in #%1.,Un code a été envoyé au n° %1.
+Sent by hand · subscribed,Envoyé à la main · inscrit
+Sent by hand · unsubscribed,Envoyé à la main · désinscrit

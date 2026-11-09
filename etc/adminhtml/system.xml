@@ -38,6 +38,11 @@
                     <validate>required-entry validate-digits validate-digits-range digits-range-0-23</validate>
                     <comment>Added to the days; 90 days is the most in all.</comment>
                 </field>
+                <field id="past_buyers" translate="label comment" type="select" sortOrder="45" showInDefault="1" showInWebsite="1" showInStore="1" canRestore="1">
+                    <label>Also Customers Who Ordered Before</label>
+                    <source_model>Magento\Config\Model\Config\Source\Yesno</source_model>
+                    <comment>No: a code only for addresses and accounts without orders, valid on the first order. Yes: someone who ordered before also gets a code when subscribing for the first time, valid on their next order. Subscribing again after unsubscribing still gives nothing.</comment>
+                </field>
                 <field id="restore_on_cancel" translate="label comment" type="select" sortOrder="50" showInDefault="1" showInWebsite="1" showInStore="1" canRestore="1">
                     <label>Code Valid Again when the Order Is Cancelled</label>
                     <source_model>Magento\Config\Model\Config\Source\Yesno</source_model>

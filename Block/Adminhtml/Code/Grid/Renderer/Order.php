@@ -22,6 +22,11 @@ class Order extends AbstractRenderer
      */
     public function render(DataObject $row)
     {
+        // the Action column: a link the grid built from the row id (no row text in it); this class, compiled on
+        // live, carries it so no new renderer has to be compiled
+        if ($this->getColumn()->getIndex() === 'smc_action') {
+            return (string)$row->getData('smc_action');
+        }
         $number = (string)$row->getData('order_increment_id');
         if ($number === '' || !$row->getData('order_id')) {
             return '';
@@ -39,6 +44,10 @@ class Order extends AbstractRenderer
      */
     public function renderExport(DataObject $row)
     {
+        if ($this->getColumn()->getIndex() === 'smc_action') {
+            return '';
+        }
+
         return (string)$row->getData('order_increment_id');
     }
 }

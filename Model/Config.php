@@ -63,6 +63,11 @@ class Config
         return min(max(0, $days) * 86400 + max(0, $hours) * 3600, self::MAX_DAYS * 86400);
     }
 
+    public function isForPastBuyers(?int $storeId = null): bool
+    {
+        return $this->flag('general/past_buyers', $storeId);
+    }
+
     public function isRestoredOnCancel(?int $storeId = null): bool
     {
         return $this->flag('general/restore_on_cancel', $storeId);

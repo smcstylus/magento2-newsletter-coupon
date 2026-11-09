@@ -57,8 +57,9 @@ subscribed when its owner presses the button on the linked page. Already subscri
 <td width="33%" valign="top">
 
 ### 🎟️ One code per address
-After confirming, a new subscriber with no orders gets a unique code by email. Re-subscribers
-get none; `+tags` and Gmail dots do not make a new address.
+After confirming, a new subscriber gets a unique code by email: for a first order, or, if the store
+allows it, for the next order of someone who ordered before. Re-subscribers get none; `+tags` and
+Gmail dots do not make a new address.
 
 </td>
 </tr>
@@ -66,8 +67,9 @@ get none; `+tags` and Gmail dots do not make a new address.
 <td valign="top">
 
 ### 🔒 Tied to the address
-The code works once, with the address it was sent to, on a first order, before it expires
-(hours and days, up to 90, or never). Refusals say why, in the cart and at checkout.
+The code works once, with the address it was sent to, before it expires (hours and days, up to
+90, or never). A first-order code counts only orders placed before it was sent. Refusals say why,
+in the cart and at checkout.
 
 </td>
 <td valign="top">
@@ -81,7 +83,8 @@ price, a catalog price rule or a tier price.
 
 ### 🧾 Codes by hand, every code listed
 **Send a Code** emails a code to any address with its own discount and validity; the **Codes**
-grid lists them all, with their use and CSV export.
+grid lists them all, says why an email did not leave, and offers **Send a code** to someone who
+asked and has no code yet.
 
 </td>
 </tr>
@@ -174,6 +177,7 @@ Remove the two lines to turn it off.
 | Enabled | No |
 | Discount (Cart Price Rule) | — |
 | Valid for (days) / and (hours) | 30 / 0 — both 0: never expires; 90 days at most |
+| Also Customers Who Ordered Before | No |
 | Code Valid Again when the Order Is Cancelled | No |
 | Email Template / Confirmation Email Template / Sender | Newsletter Coupon: Your Code / Newsletter Coupon: Confirm Your Subscription / General Contact |
 | Show the Popup | Yes |

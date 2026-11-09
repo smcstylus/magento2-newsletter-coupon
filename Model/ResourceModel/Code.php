@@ -97,10 +97,10 @@ class Code extends AbstractDb
      * Order emails are compared as email keys, so jane.doe@gmail.com's orders also
      * count for janedoe+shop@gmail.com.
      */
-    public function hasOrders(string $email, int $customerId = 0): bool
+    public function hasOrders(string $email, int $customerId = 0, ?string $before = null): bool
     {
         $key = CodeModel::emailKey($email);
-        $cacheKey = $key . '|' . $customerId;
+        $cacheKey = $key . '|' . $customerId . '|' . $before;
         if (isset($this->hasOrders[$cacheKey])) {
             return $this->hasOrders[$cacheKey];
         }
@@ -113,13 +113,14 @@ class Code extends AbstractDb
         )) . ') AND ' . $connection->quoteInto(self::emailKeySql('customer_email') . ' = ?', $key);
         $who = $customerId > 0 ? '(' . $byEmail . ') OR ' . $connection->quoteInto('customer_id = ?', $customerId) : $byEmail;
 
-        return $this->hasOrders[$cacheKey] = (bool)$connection->fetchOne(
-            $connection->select()
-                ->from($this->getTable('sales_order'), ['entity_id'])
-                ->where('state <> ?', Order::STATE_CANCELED)
-                ->where($who)
-                ->limit(1)
-        );
+        $select = $connection->select()
+            ->from($this->getTable('sales_order'), ['entity_id'])
+            ->where('state <> ?', Order::STATE_CANCELED)
+            ->where($who)
+            ->limit(1);
+        $before !== null && $before !== '' && $select->where('created_at < ?', $before);
+
+        return $this->hasOrders[$cacheKey] = (bool)$connection->fetchOne($select);
     }
 
     /**

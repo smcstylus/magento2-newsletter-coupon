@@ -4,6 +4,19 @@ All notable changes to this module are documented in this file.
 
 The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 
+## [1.5.0] - 2026-11-09
+
+### Added
+
+- Setting Also Customers Who Ordered Before (`smc_newsletter_coupon/general/past_buyers`, default No): someone who ordered before and subscribes for the first time also gets a code, valid on their next order.
+- Codes grid: a Why Not column (waiting for the confirmation, ordered before, subscribed before or codes off, email not sent, a code sent in another row); Asked from shows Sent by hand, with whether the address is subscribed or unsubscribed now; an Action column with Send a code for someone who asked and has no code, which opens Send a Code with the address, the name, the store of the customer account and First Order Only No. No link when the address has a code in another row or is unsubscribed.
+- Send a Code: the note under the rule says what a code of that rule gives, and follows the choice.
+
+### Changed
+
+- A first-order code counts only orders placed before it was issued: an order placed since without the code does not take it away.
+- Send a Code and Help no longer say the person is not subscribed to the newsletter.
+
 ## [1.4.0] - 2026-11-04
 
 ### Added

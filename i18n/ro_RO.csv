@@ -45,7 +45,6 @@ Note,Notă
 CSV,CSV
 Generate and Send,Generează și trimite
 Send a Discount Code,Trimite un cod de reducere
-The code is generated from the rule and emailed at once. It works only with this email address and only once. The person is not subscribed to the newsletter.,Codul este generat din regulă și trimis imediat prin email. Funcționează doar cu această adresă de email și o singură dată. Persoana nu este abonată la newsletter.
 "The language of the email, and the store the code is for.",Limba emailului și magazinul pentru care este codul.
 Discount (Cart Price Rule),Reducere (regulă de preț pentru coș)
 Valid for (days),Valabil (zile)
@@ -74,14 +73,13 @@ An address already subscribed gets no email at all.,O adresă deja abonată nu p
 The link opens a page with a button: mail scanners that open links do not subscribe anyone.,Linkul deschide o pagină cu un buton: scanerele de email care deschid linkurile nu abonează pe nimeni.
 "A new account with the newsletter box ticked is subscribed as Magento does it, and gets the code at once.",Un cont nou cu caseta de newsletter bifată este abonat așa cum procedează Magento și primește imediat codul.
 "Nothing for existing subscribers, nor for anyone who unsubscribes and subscribes again.",Nimic pentru abonații existenți și nici pentru cei care se dezabonează și se abonează din nou.
-"Nothing for an address, or a customer account, that already has an order (cancelled orders do not count).",Nimic pentru o adresă sau un cont de client care are deja o comandă (comenzile anulate nu se iau în calcul).
 "One code per address in its life. Addresses are compared without case, +tags and, for Gmail, dots: jane.doe+shop@gmail.com is janedoe@gmail.com.","Un cod pentru fiecare adresă, pe toată durata ei de viață. Adresele sunt comparate fără deosebire de majuscule, fără +tag-uri și, pentru Gmail, fără puncte: jane.doe+shop@gmail.com este janedoe@gmail.com."
 4. Using the code,4. Folosirea codului
 "The customer enters the code in the cart or at checkout. It is refused, with the reason, when it was used already, when it has expired, when the order's email is not the one the code was sent to, or, for a first-order code, when the address already has an order. A guest's cart has no email yet: those two checks run again when the order is placed, and the order is stopped with the reason until the code is removed.","Clientul introduce codul în coș sau la finalizarea comenzii. Codul este refuzat, cu motivul, dacă a fost deja folosit, dacă a expirat, dacă emailul comenzii nu este cel la care a fost trimis codul sau, pentru un cod valabil la prima comandă, dacă adresa are deja o comandă. Coșul unui vizitator nu are încă un email: aceste două verificări se repetă la plasarea comenzii, iar comanda este oprită, cu motivul, până când codul este eliminat."
 "When no product in the cart qualifies (all discounted, or outside the rule's categories) the customer reads that the code applies only to eligible products that are not already discounted.","Când niciun produs din coș nu se califică (toate sunt reduse sau în afara categoriilor regulii), clientul citește că acest cod se aplică doar produselor eligibile care nu sunt deja reduse."
 "Magento itself frees a coupon when its order is cancelled. The module keeps its own record, so a used code stays used unless ""Code Valid Again when the Order Is Cancelled"" is Yes.","Magento eliberează singur un cupon când comanda sa este anulată. Modulul își păstrează propria evidență, deci un cod folosit rămâne folosit, în afară de cazul în care „Cod valabil din nou când comanda este anulată” este Da."
 5. Sending a code by hand,5. Trimiterea manuală a unui cod
-"SMCstylus Tools > Newsletter Coupon > Send a Code: an address, an optional name, the store view (the email's language), the rule, the validity, whether it is for a first order only, and a note for yourself. The code is generated and emailed at once, and works only with that address. The person is not subscribed to the newsletter.","SMCstylus Tools > Newsletter Coupon > Send a Code: o adresă, un nume opțional, vizualizarea de magazin (limba emailului), regula, valabilitatea, dacă este valabil doar pentru prima comandă și o notă pentru dumneavoastră. Codul este generat și trimis imediat prin email și funcționează doar cu acea adresă. Persoana nu este abonată la newsletter."
+"SMCstylus Tools > Newsletter Coupon > Send a Code: an address, an optional name, the store view (the email's language), the rule, the validity, whether it is for a first order only, and a note for yourself. The code is generated and emailed at once, and works only with that address.","SMCstylus Tools > Newsletter Coupon > Send a Code: o adresă, un nume opțional, vizualizarea de magazin (limba emailului), regula, valabilitatea, dacă este valabil doar pentru prima comandă și o notă pentru dumneavoastră. Codul este generat și trimis imediat prin email și funcționează doar cu acea adresă."
 6. The list of codes,6. Lista codurilor
 "SMCstylus Tools > Newsletter Coupon > Codes lists every code: name, email, code, store view, source, whether the email left, expiry, when it was used and on which order. Filter and export to CSV. A subscription waiting for confirmation shows without a code.","SMCstylus Tools > Newsletter Coupon > Codes listează fiecare cod: nume, email, cod, vizualizare de magazin, sursă, dacă emailul a fost trimis, expirare, când a fost folosit și pe ce comandă. Puteți filtra și exporta în CSV. O abonare care așteaptă confirmarea apare fără cod."
 The list holds names and email addresses: give the role only to people who may see customer data.,Lista conține nume și adrese de email: acordați rolul doar persoanelor care au voie să vadă datele clienților.
@@ -177,11 +175,29 @@ About Page,Pagina Despre
 Configuration,Configurare
 Help,Ajutor
 SMCstylus Modules,Module SMCstylus
-"Show Again after Being Closed (times)","Afișează din nou după închidere (de câte ori)"
-"0 to 5. A popup closed by mistake comes back on the next pages this many times; after that it waits the days above.","Între 0 și 5. Un popup închis din greșeală revine pe paginile următoare de atâtea ori; după aceea așteaptă zilele de mai sus."
+Show Again after Being Closed (times),Afișează din nou după închidere (de câte ori)
+0 to 5. A popup closed by mistake comes back on the next pages this many times; after that it waits the days above.,Între 0 și 5. Un popup închis din greșeală revine pe paginile următoare de atâtea ori; după aceea așteaptă zilele de mai sus.
 "Popup: whether it is shown, after how many seconds, how many times it comes back on the next pages after being closed (in case it was closed by mistake) and how many days it stays away after that, the optional first-name field, and the texts. {{discount}} becomes the rule's discount.","Popup: dacă se afișează, după câte secunde, de câte ori revine pe paginile următoare după ce a fost închis (dacă a fost închis din greșeală) și câte zile lipsește după aceea, câmpul opțional pentru prenume și textele. {{discount}} devine reducerea regulii."
 free delivery,livrare gratuită
 Your free delivery code,Codul dumneavoastră de livrare gratuită
 Here is your code for free delivery on your first order:,Iată codul dumneavoastră pentru livrare gratuită la prima comandă:
 Here is your code for free delivery on your next order:,Iată codul dumneavoastră pentru livrare gratuită la următoarea comandă:
 "Enter the code in the cart or at checkout. It is for one order, with this email address.","Introduceți codul în coș sau la finalizarea comenzii. Este valabil pentru o singură comandă, cu această adresă de email."
+Also Customers Who Ordered Before,Și clienților care au mai comandat
+"No: a code only for addresses and accounts without orders, valid on the first order. Yes: someone who ordered before also gets a code when subscribing for the first time, valid on their next order. Subscribing again after unsubscribing still gives nothing.","Nu: cod doar pentru adresele și conturile fără comenzi, valabil la prima comandă. Da: și cine a mai comandat primește un cod când se abonează prima dată, valabil la următoarea comandă. Reabonarea după dezabonare tot nu aduce nimic."
+"Nothing for an address, or a customer account, that already has an order (cancelled orders do not count), unless Also Customers Who Ordered Before is Yes: then the code is valid on the next order.","Nimic pentru o adresă sau un cont care are deja o comandă (comenzile anulate nu se numără), dacă „Și clienților care au mai comandat” nu e Da: atunci codul e valabil la următoarea comandă."
+The code is generated from the chosen rule and emailed at once. It works only with this email address and only once.,Codul este generat din regula aleasă și trimis imediat prin email. Funcționează doar cu această adresă de email și o singură dată.
+"A code for free delivery: the order ships for free, the products keep their price.","Cod de livrare gratuită: comanda se livrează gratuit, produsele își păstrează prețul."
+A code for %1 off the products the rule applies to.,Cod de %1 reducere la produsele la care se aplică regula.
+The rule is inactive: the code will be refused until it is active again.,Regula este inactivă: codul va fi refuzat până când devine din nou activă.
+Why Not,De ce nu
+The email could not be sent.,Emailul nu a putut fi trimis.
+Waiting for the confirmation link to be clicked.,Se așteaptă clic pe linkul de confirmare.
+Had ordered before: no code then.,Comandase deja: atunci nu se dădea cod.
+"Subscribed before, or codes are off for this store view.",Abonat anterior sau codurile sunt oprite pe acest store view.
+Action,Acțiune
+Send a code,Trimite un cod
+Asked on #%1,Cerut la #%1
+A code was sent in #%1.,Codul a fost trimis în #%1.
+Sent by hand · subscribed,Trimis manual · abonat
+Sent by hand · unsubscribed,Trimis manual · dezabonat
