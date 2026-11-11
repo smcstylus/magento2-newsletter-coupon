@@ -19,6 +19,13 @@
     <type name="Magento\Quote\Model\CouponManagement">
         <plugin name="smcstylus_newslettercoupon_message" type="SMCstylus\NewsletterCoupon\Plugin\CouponMessage"/>
     </type>
+    <!-- Payment step: a code that does not fit the address is refused with the reason, not dropped silently -->
+    <type name="Magento\Checkout\Api\GuestPaymentInformationManagementInterface">
+        <plugin name="smcstylus_newslettercoupon_payment_email" type="SMCstylus\NewsletterCoupon\Plugin\PaymentEmailCheck"/>
+    </type>
+    <type name="Magento\Checkout\Api\PaymentInformationManagementInterface">
+        <plugin name="smcstylus_newslettercoupon_payment_email" type="SMCstylus\NewsletterCoupon\Plugin\PaymentEmailCheck"/>
+    </type>
     <!-- Cart totals: the rule's label once, not again after "Discount (label)"; after Magento's coupon_label_plugin -->
     <type name="Magento\Quote\Model\Cart\CartTotalRepository">
         <plugin name="smcstylus_newslettercoupon_totals_label" type="SMCstylus\NewsletterCoupon\Plugin\CartTotalsLabel" sortOrder="100"/>

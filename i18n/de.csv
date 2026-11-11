@@ -104,7 +104,7 @@ Your discount code is on its way to your inbox.,Ihr Gutscheincode ist auf dem We
 Too many attempts. Please try again later.,Zu viele Versuche. Bitte versuchen Sie es später erneut.
 This code has already been used.,Dieser Gutscheincode wurde bereits verwendet.
 This code has expired.,Dieser Gutscheincode ist abgelaufen.
-This code was sent to another email address. Use it with the address it was sent to.,"Dieser Gutscheincode wurde an eine andere E-Mail-Adresse gesendet. Verwenden Sie ihn mit der Adresse, an die er gesendet wurde."
+This code was sent to %1. Use it with that email address.,Dieser Gutscheincode wurde an %1 gesendet. Verwenden Sie ihn mit dieser E-Mail-Adresse.
 This code is for a first order only.,Dieser Gutscheincode gilt nur für eine Erstbestellung.
 "Cart price rule %1 cannot give codes on this store view: it must be active, on the store's website, with Use Auto Generation.","Die Warenkorb-Preisregel %1 kann in diesem Store View keine Codes vergeben: Sie muss aktiv sein, zur Website des Shops gehören und Automatische Generierung verwenden."
 No code was generated.,Es wurde kein Code erzeugt.
@@ -201,3 +201,6 @@ Asked on #%1,Angefragt unter Nr. %1
 A code was sent in #%1.,Ein Code wurde unter Nr. %1 gesendet.
 Sent by hand · subscribed,Von Hand gesendet · angemeldet
 Sent by hand · unsubscribed,Von Hand gesendet · abgemeldet
+Discount code %1: %2 Correct the email address or remove the code.,Gutscheincode %1: %2 Korrigieren Sie die E-Mail-Adresse oder entfernen Sie den Code.
+Did you mean %1?,Meinten Sie %1?
+Check the address: %1 is not a valid domain ending.,Prüfen Sie die Adresse: %1 ist keine gültige Domain-Endung.

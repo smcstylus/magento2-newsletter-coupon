@@ -1,0 +1,18 @@
+<?php
+/**
+ * SMCstylus_NewsletterCoupon – Starts the "Did you mean …?" hint under the checkout's email fields.
+ *
+ * @author    Mihai Calin Simion <simion.mihai.calin@gmail.com> | https://smcstylus.com
+ * @copyright Copyright (c) 2026 Mihai Calin Simion
+ * @license   MIT, see the LICENSE file
+ * @link      https://github.com/smcstylus/magento2-newsletter-coupon
+ *
+ * @var \Magento\Framework\View\Element\Template $block
+ */
+$config = ['SMCstylus_NewsletterCoupon/js/email-typo' => [
+    // %1 stays a marker: the script puts the clickable address there
+    'text' => (string)__('Did you mean %1?', '%1'),
+    'badTld' => (string)__('Check the address: %1 is not a valid domain ending.', '%1'),
+]];
+?>
+<script type="text/x-magento-init"><?= /* @noEscape */ json_encode(['*' => $config], JSON_HEX_TAG | JSON_HEX_AMP | JSON_UNESCAPED_UNICODE) ?></script>

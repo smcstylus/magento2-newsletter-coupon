@@ -4,6 +4,17 @@ All notable changes to this module are documented in this file.
 
 The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 
+## [1.6.0] - 2026-11-10
+
+### Added
+
+- Payment step check: when the payment is submitted (guest or customer), a code that does not fit the address is refused with the reason — "Discount code X: This code was sent to joh***@yahoo.com. Use it with that email address. Correct the email address or remove the code." Before, the totals dropped the code silently: the checkout still showed the discount, the order was placed at full price, or the gateway rejected a card authenticated (3-D Secure) for the discounted amount.
+- Checkout email hint: under the email fields, "Did you mean …@yahoo.com?" for a mistyped domain — an ending that is not a real top-level domain (IANA list, `view/frontend/web/js/tlds.js`) becomes the nearest common one, and about 115 mailbox providers catch typos in the name; "Check the address: .xyz is not a valid domain ending." when nothing fits. Texts in en/ro/fr/de/it.
+
+### Changed
+
+- "Sent to another address" now names the masked address the code was sent to, in the cart, at checkout and when the order is placed.
+
 ## [1.5.0] - 2026-11-09
 
 ### Added

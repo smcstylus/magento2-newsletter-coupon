@@ -1,7 +1,7 @@
 <?xml version="1.0"?>
 <!--
 /**
- * SMCstylus_NewsletterCoupon – No popup in the checkout.
+ * SMCstylus_NewsletterCoupon – No popup in the checkout; a hint for mistyped email domains.
  *
  * @author    Mihai Calin Simion <simion.mihai.calin@gmail.com> | https://smcstylus.com
  * @copyright Copyright (c) 2026 Mihai Calin Simion
@@ -13,5 +13,9 @@
       xsi:noNamespaceSchemaLocation="urn:magento:framework:View/Layout/etc/page_configuration.xsd">
     <body>
         <referenceBlock name="smcstylus.newsletter.coupon.popup" remove="true"/>
+        <referenceContainer name="before.body.end">
+            <block class="Magento\Framework\View\Element\Template" name="smcstylus.newsletter.coupon.email.typo"
+                   template="SMCstylus_NewsletterCoupon::email-typo.phtml"/>
+        </referenceContainer>
     </body>
 </page>

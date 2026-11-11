@@ -51,8 +51,9 @@ class Guard
 
     /**
      * Why the code cannot be used on this cart; null when it can, or is not ours.
+     * $email: the address the customer is submitting, before the cart has it.
      */
-    public function check(string $couponCode, Quote $quote): ?Phrase
+    public function check(string $couponCode, Quote $quote, ?string $email = null): ?Phrase
     {
         if (!$this->isOurs($couponCode)) {
             return null;
@@ -64,12 +65,13 @@ class Guard
         if ($code->isExpired()) {
             return __('This code has expired.');
         }
-        $email = $this->email($quote);
+        $email = $email !== null ? trim($email) : $this->email($quote);
         if ($email === '') {
             return null;
         }
         if (Code::emailKey($email) !== (string)$code->getData('email_key')) {
-            return __('This code was sent to another email address. Use it with the address it was sent to.');
+            // the masked address lets a customer spot a typo (yahoo.con) without disclosing the address
+            return __('This code was sent to %1. Use it with that email address.', self::mask((string)$code->getData('email')));
         }
         // first order: no order placed before the code was issued; an order placed since, without the code, does not
         // take the code away (otherwise it could never be used)
@@ -80,6 +82,19 @@ class Guard
         }
 
         return null;
+    }
+
+    /**
+     * john.smith@yahoo.com → joh***@yahoo.com
+     */
+    public static function mask(string $email): string
+    {
+        $at = strrpos($email, '@');
+        if ($at === false) {
+            return '***';
+        }
+
+        return mb_substr(substr($email, 0, $at), 0, min(3, max(1, $at - 1))) . '***' . substr($email, $at);
     }
 
     private function email(Quote $quote): string

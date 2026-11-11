@@ -69,7 +69,7 @@ Gmail dots do not make a new address.
 ### 🔒 Tied to the address
 The code works once, with the address it was sent to, before it expires (hours and days, up to
 90, or never). A first-order code counts only orders placed before it was sent. Refusals say why,
-in the cart and at checkout.
+in the cart and at checkout, naming the masked address the code went to (joh***@yahoo.com).
 
 </td>
 <td valign="top">
@@ -146,8 +146,16 @@ links subscribe nobody. After the button, a new subscriber with no orders receiv
 
 **Using the code.** The code is refused, with the reason, when it was used already, has expired,
 the order's email is not the one it was sent to, or the address already has an order (for
-first-order codes). A guest's order is checked again when it is placed, and two orders placed at
-the same moment cannot share a code. Whether a cancelled order frees its code is a setting.
+first-order codes). The refusal names the masked address the code was sent to (joh***@yahoo.com), so
+a typo shows. The address is checked again when the payment is submitted: a code that does not fit is
+refused there with that reason, instead of disappearing from the totals, which would place the order
+at full price or make a card authenticated (3-D Secure) for the discounted amount fail. Two orders
+placed at the same moment cannot share a code. Whether a cancelled order frees its code is a setting.
+
+**Email typos at checkout.** Under the checkout's email fields, a mistyped domain gets a clickable
+"Did you mean …@yahoo.com?": an ending that is not a real top-level domain (IANA list, `.con`) is
+corrected to the nearest common one, and some 115 mailbox providers (yahoo.co.uk, orange.fr, web.de…)
+catch typos in the name too. Nothing changes until the customer clicks.
 
 **Codes**
 

@@ -104,7 +104,7 @@ Your discount code is on its way to your inbox.,Codul dumneavoastră de reducere
 Too many attempts. Please try again later.,Prea multe încercări. Vă rugăm să încercați din nou mai târziu.
 This code has already been used.,Acest cod a fost deja folosit.
 This code has expired.,Acest cod a expirat.
-This code was sent to another email address. Use it with the address it was sent to.,Acest cod a fost trimis la o altă adresă de email. Folosiți-l cu adresa la care a fost trimis.
+This code was sent to %1. Use it with that email address.,Acest cod a fost trimis la %1. Folosiți-l cu această adresă de email.
 This code is for a first order only.,Acest cod este valabil doar pentru prima comandă.
 "Cart price rule %1 cannot give codes on this store view: it must be active, on the store's website, with Use Auto Generation.","Regula de preț pentru coș %1 nu poate oferi coduri pe această vizualizare de magazin: trebuie să fie activă, pe website-ul magazinului, cu Use Auto Generation."
 No code was generated.,Nu a fost generat niciun cod.
@@ -201,3 +201,6 @@ Asked on #%1,Cerut la #%1
 A code was sent in #%1.,Codul a fost trimis în #%1.
 Sent by hand · subscribed,Trimis manual · abonat
 Sent by hand · unsubscribed,Trimis manual · dezabonat
+Discount code %1: %2 Correct the email address or remove the code.,Codul de reducere %1: %2 Corectați adresa de email sau eliminați codul.
+Did you mean %1?,Ați vrut să scrieți %1?
+Check the address: %1 is not a valid domain ending.,Verificați adresa: %1 nu este o terminație de domeniu validă.
