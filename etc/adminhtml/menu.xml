@@ -20,7 +20,7 @@
         <add id="SMCstylus_NewsletterCoupon::send" title="Send a Code" module="SMCstylus_NewsletterCoupon"
              parent="SMCstylus_NewsletterCoupon::section" action="smcnewslettercoupon/code/send" sortOrder="252"
              resource="SMCstylus_NewsletterCoupon::send"/>
-        <add id="SMCstylus_NewsletterCoupon::config" title="Configuration" module="SMCstylus_NewsletterCoupon"
+        <add id="SMCstylus_NewsletterCoupon::config" title="Settings" module="SMCstylus_NewsletterCoupon"
              parent="SMCstylus_NewsletterCoupon::section" action="adminhtml/system_config/edit/section/smc_newsletter_coupon"
              sortOrder="253" resource="SMCstylus_NewsletterCoupon::config"/>
         <add id="SMCstylus_NewsletterCoupon::help" title="Help" module="SMCstylus_NewsletterCoupon"

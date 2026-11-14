@@ -94,7 +94,7 @@ asked and has no code yet.
 
 - Magento Open Source / Adobe Commerce 2.4.6 or later (tested up to 2.4.6-p15; 2.4.8 checked against its source)
 - PHP 8.1 – 8.4
-- [SMCstylus_MainCore](https://github.com/smcstylus/magento2-main-core) 1.13.0 or later
+- [SMCstylus_MainCore](https://github.com/smcstylus/magento2-main-core) 1.30.5 or later
 - A working email transport: Magento's own SMTP or sendmail, or an SMTP module
 
 ## Install

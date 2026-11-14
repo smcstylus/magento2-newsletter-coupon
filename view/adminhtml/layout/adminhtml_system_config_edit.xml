@@ -1,0 +1,25 @@
+<?xml version="1.0"?>
+<!--
+/**
+ * SMCstylus_NewsletterCoupon – Module tabs on the Settings page.
+ *
+ * @author    Mihai Calin Simion <simion.mihai.calin@gmail.com> | https://smcstylus.com
+ * @copyright Copyright (c) 2026 Mihai Calin Simion
+ * @license   MIT, see the LICENSE file
+ * @link      https://github.com/smcstylus/magento2-newsletter-coupon
+ */
+-->
+<page xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+      xsi:noNamespaceSchemaLocation="urn:magento:framework:View/Layout/etc/page_configuration.xsd">
+    <body>
+        <referenceContainer name="page.main.actions">
+            <block class="SMCstylus\MainCore\Block\Adminhtml\ModuleNav" name="smcnewslettercoupon.settings.nav" before="-">
+                <arguments>
+                    <argument name="menu_id" xsi:type="string">SMCstylus_NewsletterCoupon::section</argument>
+                    <argument name="section" xsi:type="string">smc_newsletter_coupon</argument>
+                    <argument name="active" xsi:type="string">SMCstylus_NewsletterCoupon::config</argument>
+                </arguments>
+            </block>
+        </referenceContainer>
+    </body>
+</page>
