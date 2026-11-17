@@ -16,6 +16,10 @@
         <plugin name="smcstylus_newslettercoupon_newsletter_form" type="SMCstylus\NewsletterCoupon\Plugin\NewsletterForm"/>
     </type>
     <!-- Cart page form: say why the code was refused -->
+    <!-- "customer" section: already subscribed, so the popup stays closed -->
+    <type name="Magento\Customer\CustomerData\Customer">
+        <plugin name="smcstylus_newslettercoupon_customer_subscribed" type="SMCstylus\NewsletterCoupon\Plugin\CustomerSubscribed"/>
+    </type>
     <type name="Magento\Checkout\Controller\Cart\CouponPost">
         <plugin name="smcstylus_newslettercoupon_cart_message" type="SMCstylus\NewsletterCoupon\Plugin\CartCouponMessage"/>
     </type>

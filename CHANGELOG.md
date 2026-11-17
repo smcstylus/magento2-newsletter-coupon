@@ -4,6 +4,12 @@ All notable changes to this module are documented in this file.
 
 The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 
+## [1.8.1] - 2026-11-17
+
+### Fixed
+
+- The popup no longer opens for a signed-in customer who is already subscribed to the newsletter. The `customer` section tells it (`smc_nl_subscribed`), so it also works on pages from the full page cache; the section is reloaded when the subscription changes (account newsletter page, confirmation link).
+
 ## [1.8.0] - 2026-11-17
 
 ### Added

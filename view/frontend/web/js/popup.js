@@ -1,7 +1,8 @@
 /**
  * SMCstylus_NewsletterCoupon – Subscription popup.
  *
- * Opens after the delay unless the visitor subscribed from it, or closed it
+ * Opens after the delay unless the visitor subscribed from it, is a signed-in customer who is already subscribed
+ * ("customer" section, see Plugin/CustomerSubscribed), or closed it
  * fewer than repeatDays ago (remembered in this browser). A closing only starts
  * that pause after closeRetries closings: before, the popup comes back on the
  * next page, in case it was closed by mistake.
@@ -11,7 +12,7 @@
  * @license   MIT, see the LICENSE file
  * @link      https://github.com/smcstylus/magento2-newsletter-coupon
  */
-define(['jquery', 'mage/cookies'], function ($) {
+define(['jquery', 'Magento_Customer/js/customer-data', 'mage/cookies'], function ($, customerData) {
     'use strict';
 
     var KEY = 'smcNewsletterCoupon';
@@ -62,6 +63,9 @@ define(['jquery', 'mage/cookies'], function ($) {
         }
 
         function open() {
+            if (customerData.get('customer')().smc_nl_subscribed) {
+                return;
+            }
             lastFocus = document.activeElement;
             root.prop('hidden', false).addClass('is-open');
             // the dialog, not a field: on phones a focused field opens the keyboard at once
