@@ -36,6 +36,9 @@
                 <button>Subscribe to the newsletter</button>
                 <success>Thank you! If this address is not subscribed yet, we have sent it an email to confirm the subscription; please also check your spam folder. Your code follows the confirmation.</success>
             </popup>
+            <urls>
+                <vouchers>vouchers</vouchers>
+            </urls>
         </smc_newsletter_coupon>
     </default>
 </config>

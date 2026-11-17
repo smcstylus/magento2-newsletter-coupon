@@ -110,6 +110,15 @@
                     <comment><![CDATA[Under the form, e.g. the privacy policy. Links (&lt;a href&gt;), &lt;strong&gt; and &lt;em&gt; are kept.]]></comment>
                 </field>
             </group>
+            <group id="urls" translate="label comment" sortOrder="90" showInDefault="1" showInWebsite="1" showInStore="1">
+                <label>Storefront URLs</label>
+                <comment>URL key of the page, set for each store view in its language. Lowercase letters, digits and hyphens; an invalid key falls back to the default. The native address keeps working.</comment>
+                <field id="vouchers" translate="label comment" type="text" sortOrder="10" showInDefault="1" showInWebsite="1" showInStore="1" canRestore="1">
+                    <label>My Vouchers Page</label>
+                    <comment>/&lt;key&gt;: the signed-in customer's vouchers, in the account.</comment>
+                    <validate>required-entry validate-identifier</validate>
+                </field>
+            </group>
         </section>
     </system>
 </config>

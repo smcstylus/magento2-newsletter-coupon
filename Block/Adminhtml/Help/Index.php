@@ -143,6 +143,14 @@ class Index extends AbstractHelp
                     ['type' => 'note', 'text' => (string)__('With SMCstylus Google Captcha the popup can be protected too, without changing either module: in its custom forms add the selector .smc-nlc__form and the path /smcnewslettercoupon/subscribe/index (per store view if needed). Remove the two lines to turn it off. The popup sends the captcha\'s token with the form and asks for a new one on every try.')],
                 ],
             ],
+            [
+                'id' => 'urls',
+                'title' => (string)__('8. Address of the vouchers page'),
+                'blocks' => [
+                    ['type' => 'p', 'text' => (string)__('The vouchers page is part of the customer account. Its address is a setting for each store view (Storefront URLs > My Vouchers Page): write the word in that store\'s language, and the links in the shop and in emails use it as /<key>.')],
+                    ['type' => 'note', 'text' => (string)__('A key that is empty, or not made of lowercase letters, digits and hyphens, falls back to `vouchers`. The native address `/customer/account/?section=vouchers` keeps working.')],
+                ],
+            ],
         ];
     }
 }
